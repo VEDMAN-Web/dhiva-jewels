@@ -272,7 +272,7 @@ body {
 .k .hx {
   position: absolute;
   z-index: 5;
-  left: max(24px, calc(50vw - 620px));
+  left: max(24px, calc(50 * var(--vw) - 620px));
   top: 150px;
   width: 620px;
 }
@@ -291,7 +291,7 @@ body {
 .k .dk {
   position: absolute;
   z-index: 6;
-  left: max(24px, calc(50vw - 620px));
+  left: max(24px, calc(50 * var(--vw) - 620px));
   bottom: 30px;
   display: flex;
   gap: 12px;
@@ -2454,14 +2454,6 @@ body {
     transform: scaleX(1);
   }
 }
-@keyframes hdg {
-  from {
-    background-color: rgba(52, 6, 18, 0.3);
-  }
-  to {
-    background-color: rgba(52, 6, 18, 0.95);
-  }
-}
 @keyframes b0 {
   40% {
     scale: 1.5;
@@ -2574,8 +2566,6 @@ body {
 .k .hb {
   position: absolute;
   inset: 0;
-  opacity: 0;
-  transition: opacity 1.3s;
 }
 .k .hb.b0 {
   background: radial-gradient(60% 80% at 74% 46%, #8e1c39, #5a0d20 58%, #2c040d);
@@ -2585,11 +2575,6 @@ body {
 }
 .k .hb.b2 {
   background: radial-gradient(60% 80% at 74% 46%, #b9812b, #7a4c12 58%, #3f2407);
-}
-.k .t0 .b0,
-.k .t1 .b1,
-.k .t2 .b2 {
-  opacity: 1;
 }
 .k .hv .hi,
 .k .hv .af {
@@ -3113,7 +3098,7 @@ body {
   @media (prefers-reduced-motion: no-preference) {
     .k .hd:has(+ main > .hero:first-child),
     .k .hd:has(+ main > .pb:first-child) {
-      animation: hdg linear both;
+      animation: glass linear both;
       animation-timeline: scroll();
       animation-range: 0 220px;
     }

@@ -29,7 +29,7 @@ export default function BoxBuilder({ pieces, count, price, title, size }: { piec
   );
   return (
     <section className="bx cv"><div className="w">
-      <div className="rv"><h2 className="foil" style={{ fontSize: 'clamp(46px,5.4vw,72px)' }}>{title}</h2><p aria-live="polite" style={{ margin: '12px 0 22px', fontSize: 18 }}>{msg}</p>{button}</div>
+      <div className="rv"><h2 className="foil" style={{ fontSize: 'clamp(46px,calc(5.4 * var(--vw)),72px)' }}>{title}</h2><p aria-live="polite" style={{ margin: '12px 0 22px', fontSize: 18 }}>{msg}</p>{button}</div>
       <div className="bo rv">{slots}<div className="pk" role="group" aria-label="Pieces to choose">{pieces.map((p) => <button key={p.slug} aria-pressed={picked.includes(p.slug)} aria-label={p.name} onClick={() => tap(p.slug)}><Pic p={p} w={80} /></button>)}</div></div>
     </div></section>
   );

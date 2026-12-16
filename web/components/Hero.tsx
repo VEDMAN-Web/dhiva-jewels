@@ -36,10 +36,15 @@ export default function Hero({ slides, heading, seconds, tiles, children }: { sl
   }, [paused, many, rest, seconds, now.i, go]);
 
   const s = slides[now.i];
+  const before = slides[now.was]?.mood;
+  const was = before && before !== s.mood ? mood[before] : ''; // the old colour stays underneath while the new one spreads over it
   return (
     <section ref={root} className={`hero s2 hv ${mood[s.mood]}`} aria-roledescription="carousel" aria-label="Featured looks"
       onTouchStart={(e) => { touch.current = e.changedTouches[0].clientX; }} onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - touch.current; if (many && Math.abs(d) > 45) go(now.i + (d < 0 ? 1 : -1)); }}>
-      <div className="hb b0" /><div className="hb b1" /><div className="hb b2" /><div className="af" />
+      {was && <div className={`hb ${was.replace('t', 'b')}`} />}
+      {was && <div key={`w${now.i}`} className={`hw ${mood[s.mood].replace('t', 'w')}`} />}
+      <div key={`b${now.i}`} className={`hb ${mood[s.mood].replace('t', 'b')} ${was ? 'new' : ''}`} />
+      <div className="af" />
       <div className="hi">
         {slides.map((x, i) => (
           <div key={x.image.id + i} className={`hs ${i === now.i ? `on x${i % 3} ${first ? 'first' : ''}` : i === now.was ? 'was' : ''}`} aria-hidden={i !== now.i}>

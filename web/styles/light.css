@@ -1,5 +1,12 @@
 /* Same look as design.css, drawn in a way phones can do cheaply.
    Patterns and shimmer are moved as ready-made layers instead of being repainted on every frame. */
+/* The whole site is drawn a little smaller, as if the browser zoom were 80% on computers and 90% on phones.
+   "vw" and "vh" do not know about this zoom, so sizes that follow the window use --vw and --vh instead. */
+:root { zoom: .9; --vw: 1.1111vw; --vh: 1.1111vh; }
+@media (min-width: 1181px) { :root { zoom: .8; --vw: 1.25vw; --vh: 1.25vh; } }
+/* iPhones jump in when a box with text under 16px is tapped: 18 x .9 stays above that. */
+@media (max-width: 820px) { .k input, .k select, .k textarea { font-size: 18px; } }
+
 @keyframes pattern { to { transform: translate3d(64px, 128px, 0); } }
 @keyframes foil { to { transform: translate3d(66.6667%, 0, 0); } }
 @keyframes orb { 50% { transform: translate3d(90px, 50px, 0) scale(1.18); } }
@@ -76,6 +83,34 @@
 @media (min-width: 821px) { .k .hv .hx { top: 112px; } .k .hx p.hk1 { font-size: 116px; } }
 @media (max-width: 820px) {
   .k .fl { display: flex; }
-  .k .fl select { width: auto; margin-top: 0; }
+  .k .fl select { width: auto; margin-top: 0; font-size: 18px; }
   .k .pb h1 { padding-inline: 14px; }
 }
+
+/* On short pages the footer still sits at the bottom of the screen. */
+.k { min-height: calc(100 * var(--vh)); }
+.k .ft { position: sticky; top: calc(100 * var(--vh)); }
+
+/* Hero colour change: the new colour spreads out from behind the model, like light through coloured glass. */
+.k .hb.new { animation: show 1.2s 1s ease-in-out both; }
+.k .hw { position: absolute; left: 74%; top: 46%; width: 280vmax; aspect-ratio: 1; margin: -140vmax 0 0 -140vmax; border-radius: 50%; opacity: 0; animation: spread 2.6s cubic-bezier(.45, .05, .35, 1) both; }
+.k .hw.w0 { background: radial-gradient(closest-side, #8e1c39, #8e1c39 24%, #5a0d20 66%, transparent); }
+.k .hw.w1 { background: radial-gradient(closest-side, #1f6b53, #1f6b53 24%, #0d3a2d 66%, transparent); }
+.k .hw.w2 { background: radial-gradient(closest-side, #b9812b, #b9812b 24%, #7a4c12 66%, transparent); }
+@keyframes show { from { opacity: 0; } }
+@keyframes spread { from { opacity: 1; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
+
+/* Glass bar at the top, and the one at the bottom on phones. Over the hero it is clear glass, so it takes the colour behind it.
+   Further down the page it is tinted in the same colour as the hero, so the words on it stay easy to read. */
+@property --bar { syntax: '<color>'; inherits: true; initial-value: #4b0a18; }
+.k { --bar: #4b0a18; transition: --bar 1.8s; }
+.k:has(.hv.t1, .pb.g) { --bar: #0a2f24; }
+.k:has(.hv.t2) { --bar: #4f2d07; }
+.k .hd, .k .hd.in {
+  background: linear-gradient(140deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .05) 45%, rgba(255, 255, 255, .11)), color-mix(in srgb, var(--bar) 86%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(1.35); backdrop-filter: blur(18px) saturate(1.35);
+  border-color: rgba(255, 240, 205, .4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -1px 0 rgba(255, 255, 255, .12), 0 18px 40px -24px rgba(0, 0, 0, .6);
+}
+@keyframes glass { from { background-color: color-mix(in srgb, var(--bar) 45%, transparent); } to { background-color: color-mix(in srgb, var(--bar) 86%, transparent); } }
+.k .tb.glass { background: linear-gradient(140deg, rgba(255, 255, 255, .16), transparent 55%, rgba(255, 255, 255, .1)), color-mix(in srgb, var(--bar) 82%, transparent); }
