@@ -45,8 +45,8 @@ export function build(img, slug) {
 
   const home = [
     s('hero', { heading: 'Imitation jewellery for every day', seconds: 5, badge: '₹199', badgeTop: 'Shuru', badgeBottom: 'se', products: pick('hoop', 'heartc', 'link', 'twin'), slides: [
-      { image: img('hero-curly-updo-hd', '45% 20%'), title: 'Thoda gold. Har roz.', text: 'Gold and silver imitation jewellery you can wear to class, to work and straight to dinner. Prices start at ₹199, so wear it daily.', button: go('Shop new in', '/jewellery'), mood: 'wine' },
       { image: img('hero-off-shoulder-hd', '50% 30%'), title: 'Nazar hategi nahi', text: 'Big earrings, stacked bangles and layered chains for the evenings when you walk in and the whole room looks up.', button: go('Shop party pieces', '/jewellery/party-wear'), mood: 'emerald' },
+      { image: img('hero-curly-updo-hd', '45% 20%'), title: 'Thoda gold. Har roz.', text: 'Gold and silver imitation jewellery you can wear to class, to work and straight to dinner. Prices start at ₹199, so wear it daily.', button: go('Shop new in', '/jewellery'), mood: 'wine' },
       { image: img('hero-low-light-hd', '50% 20%'), title: 'Dim light, full glow', text: 'One pair of earrings and one good lamp. Pick the pieces that look even better once the sun goes down.', button: go('Shop earrings', '/jewellery/earrings'), mood: 'gold' },
       { image: img('hero-wine-lehenga-hd', '40% 20%'), title: 'Rani wali feeling', text: 'Chokers, bangles and rings for sangeet, reception and every cousin who is getting married this year. Dress like the main guest.', button: go('Shop wedding guest', '/jewellery/wedding-guest'), mood: 'wine' },
       { image: img('hero-flower-earring-hd', '70% 20%'), title: 'Dekhte reh jaoge', text: 'Bold lashes and bolder earrings. These are the pieces that start a conversation before you have even said hello to anyone.', button: go('Shop earrings', '/jewellery/earrings'), mood: 'emerald' },

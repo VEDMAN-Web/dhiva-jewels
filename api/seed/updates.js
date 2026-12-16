@@ -125,6 +125,14 @@ const updates = {
     }
     await db.collection('settings').updateOne({ _id: 'main', business: { $exists: false } }, { $set: { business: { name: '', officer: '', officerRole: '', officerEmail: '', officerPhone: '' } } });
   },
+  '2026-12-17-hero-opens-with-nazar': async () => {
+    const home = await db.collection('pages').findOne({ path: '/' });
+    const slides = home?.sections.find((x) => x.type === 'hero')?.props.slides ?? [];
+    const at = slides.findIndex((x) => x.title === 'Nazar hategi nahi');
+    if (at < 1) return;
+    slides.unshift(...slides.splice(at, 1));
+    await db.collection('pages').updateOne({ _id: home._id }, { $set: { sections: home.sections, updatedAt: new Date() } });
+  },
 };
 
 export async function update() {
