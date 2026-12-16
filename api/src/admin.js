@@ -7,20 +7,26 @@ import { db, out } from './db.js';
 import { HttpError, notFound, parse } from './http.js';
 import { Collection, EditAdmin, NewAdmin, OrderUpdate, Page, Post, Product, Redirect, Settings } from './shapes.js';
 import { parseSections, sectionTypes } from './sections.js';
-import { checkPassword, hashPassword, login, publicAdmin, requireAdmin, requireOwner } from './auth.js';
+import { acceptInvite, checkPassword, hashPassword, login, publicAdmin, requireAdmin, requireOwner } from './auth.js';
 import { deleteImage, saveImage, usedIn } from './media.js';
 import { refreshStore } from './store.js';
 import { getSettings } from './public.js';
 
 export const router = Router();
+const NewPassword = z.string().min(10, 'Use at least 10 letters or numbers').max(200);
 
 router.post('/login', rateLimit({ windowMs: 15 * 60 * 1000, limit: 5, skipSuccessfulRequests: true, keyGenerator: (req) => String(req.body?.email ?? '').toLowerCase().trim(), message: { error: 'Too many wrong tries. Please wait 15 minutes.' } }), async (req, res) => res.json(await login(req.body?.email, req.body?.password)));
+
+router.post('/welcome', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, message: { error: 'Too many tries. Please wait 15 minutes.' } }), async (req, res) => {
+  const { code, password } = parse(z.object({ code: z.string().regex(/^[a-f0-9]{48}$/, 'This link is not complete.'), password: NewPassword }), req.body);
+  res.json(await acceptInvite(code, password));
+});
 
 router.use(requireAdmin);
 router.get('/me', (req, res) => res.json(publicAdmin(req.admin)));
 router.post('/logout', async (req, res) => { await db.collection('sessions').deleteOne({ _id: req.sessionId }); res.json({ ok: true }); });
 router.post('/password', async (req, res) => {
-  const { current, next } = parse(z.object({ current: z.string(), next: z.string().min(10, 'Use at least 10 letters or numbers').max(200) }), req.body);
+  const { current, next } = parse(z.object({ current: z.string(), next: NewPassword }), req.body);
   if (!(await checkPassword(current, req.admin.password))) throw new HttpError(400, 'Your current password is wrong.', { current: 'Wrong password' });
   await db.collection('admins').updateOne({ _id: req.admin._id }, { $set: { password: await hashPassword(next) } });
   await db.collection('sessions').deleteMany({ adminId: req.admin._id, _id: { $ne: req.sessionId } });

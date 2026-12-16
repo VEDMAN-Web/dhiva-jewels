@@ -3,9 +3,9 @@
 ## What we are building
 | Part | Folder / repo | Tech | Lives on |
 |---|---|---|---|
-| Store (customers see this) | `dhiva-jewels/web` | Next.js, TypeScript | DigitalOcean droplet (Docker) |
+| Store (customers see this) | `dhiva-jewels/web` | Next.js, TypeScript | DigitalOcean droplet |
 | API and database | `dhiva-jewels/api` | Node.js, Express, MongoDB | DigitalOcean droplet |
-| Admin panel | `dhiva-jewels-admin` | Next.js, TypeScript | DigitalOcean droplet (Docker) |
+| Admin panel | `dhiva-jewels-admin` | Next.js, TypeScript | DigitalOcean droplet |
 | Photos | made into small sizes by the API | sharp, WebP | Droplet, cached by Cloudflare |
 
 Admin saves -> API stores it -> API tells the store which pages changed -> only those pages are rebuilt.
@@ -28,7 +28,7 @@ Adding a section type = one entry in `api/src/sections.js` and one component in 
 3. Admin panel -> create a product, move a section, see both on the store
 4. SEO -> every page type has title, description, canonical, structured data, sitemap entry; tested by script
 5. Speed -> Lighthouse mobile on home, collection, product: see budget below
-6. Deploy: store, admin, API and database on one droplet in Bangalore with Docker and Caddy (HTTPS), Cloudflare in front once we have a domain
+6. Deploy: store, admin, API and database on one droplet in Bangalore next to the existing sites (nginx, HTTPS), Cloudflare in front once we have a domain. See `deploy/README.md`
 
 ## Speed budget (mobile)
 | Check | Limit |

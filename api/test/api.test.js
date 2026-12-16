@@ -171,3 +171,15 @@ test('sign-ups and messages', async () => {
   assert.equal(stats.newMessages, 1);
   assert.equal(stats.salesWeek.length, 7);
 });
+
+test('the owner link sets a password once', async () => {
+  const { inviteOwner } = await import('../src/auth.js');
+  const code = await inviteOwner('boss@example.com');
+  assert.equal((await call('POST', '/admin/welcome', { code, password: 'short' }, null)).status, 400);
+  const first = await call('POST', '/admin/welcome', { code, password: 'a-brand-new-one' }, null);
+  assert.equal(first.status, 200);
+  assert.equal((await call('GET', '/admin/me', undefined, first.body.token)).body.role, 'owner');
+  assert.equal((await call('POST', '/admin/welcome', { code, password: 'somebody-elses' }, null)).status, 400, 'works only once');
+  assert.equal((await call('POST', '/admin/login', { email: 'boss@example.com', password: 'a-brand-new-one' }, null)).status, 200);
+  assert.ok(!JSON.stringify((await call('GET', '/admin/admins')).body).includes('invite'));
+});

@@ -8,6 +8,7 @@ const prod = process.env.NODE_ENV === 'production';
 export const config = {
   prod,
   port: Number(need('PORT', 4000)),
+  host: need('HOST', prod ? '127.0.0.1' : '0.0.0.0'),
   mongoUrl: need('MONGO_URL', prod ? undefined : 'mongodb://127.0.0.1:27117'),
   dbName: need('DB_NAME', 'dhiva'),
   mediaDir: need('MEDIA_DIR', prod ? undefined : './media'),

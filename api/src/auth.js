@@ -17,8 +17,29 @@ export async function checkPassword(password, stored) {
   return timingSafeEqual(key, await derive(password, salt, 64));
 }
 
+// A link that works once and for 7 days, to choose a password without anyone else ever knowing it.
+export async function inviteOwner(email) {
+  const code = randomBytes(24).toString('hex');
+  const now = new Date();
+  await db.collection('admins').updateOne({ email: email.toLowerCase().trim() }, {
+    $set: { invite: { code: hashToken(code), expiresAt: new Date(now.getTime() + WEEK) }, role: 'owner', active: true, updatedAt: now },
+    $setOnInsert: { name: 'Owner', password: await hashPassword(randomBytes(32).toString('hex')), createdAt: now },
+  }, { upsert: true });
+  return code;
+}
+
+export async function acceptInvite(code, password) {
+  const admin = await db.collection('admins').findOneAndUpdate(
+    { 'invite.code': hashToken(code), 'invite.expiresAt': { $gt: new Date() }, active: true },
+    { $set: { password: await hashPassword(password), updatedAt: new Date() }, $unset: { invite: '' } },
+  );
+  if (!admin) throw new HttpError(400, 'This link was already used or is too old. Ask for a new one.');
+  await db.collection('sessions').deleteMany({ adminId: admin._id });
+  return login(admin.email, password);
+}
+
 const DUMMY = `${'00'.repeat(16)}:${'00'.repeat(64)}`;
-export const publicAdmin = (a) => { const { password, ...rest } = out(a); return rest; };
+export const publicAdmin = (a) => { const { password, invite, ...rest } = out(a); return rest; };
 
 export async function login(email, password) {
   const admin = await db.collection('admins').findOne({ email: String(email).toLowerCase().trim() });

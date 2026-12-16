@@ -1,0 +1,81 @@
+/* Same look as design.css, drawn in a way phones can do cheaply.
+   Patterns and shimmer are moved as ready-made layers instead of being repainted on every frame. */
+@keyframes pattern { to { transform: translate3d(64px, 128px, 0); } }
+@keyframes foil { to { transform: translate3d(66.6667%, 0, 0); } }
+@keyframes orb { 50% { transform: translate3d(90px, 50px, 0) scale(1.18); } }
+@keyframes in { from { translate: 0 24px; } }
+
+.k .dr::before, .k .bx::before, .k .sg::before, .k .pb::before, .k .hv::before { inset: -128px 0 0 -64px; animation: pattern 26s linear infinite; }
+
+.k .bt, .k .mq, .k .hv .af { background: none; animation: none; isolation: isolate; overflow: hidden; }
+.k .bt::before, .k .mq::before, .k .hv .af::before { content: ''; position: absolute; z-index: -1; top: 0; bottom: 0; left: -200%; width: 300%; background: var(--foil); background-size: 66.6667% 100%; animation: foil 7s linear infinite; }
+.k .mq { position: relative; }
+.k .mq::before { animation-duration: 9s; }
+.k .hv .hx .bt { animation: up1 .9s .38s cubic-bezier(.2, .8, .2, 1) both; }
+
+/* Behind these there is only a soft plain colour, so blurring it changes nothing. */
+.k .pc, .k .dr .pc, .k .pn, .k .bigpk button, .k .ra button, .k .bc1, .k .sv, .k .sg .fm { -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* Sections off screen are not drawn, which also pauses their animations. */
+@supports (overflow-clip-margin: 60px) {
+  .k main > .cv { content-visibility: auto; contain-intrinsic-size: auto 640px; }
+  .k main > .cv:not(.dr, .bx, .sg) { overflow-clip-margin: 70px; }
+}
+
+/* The first slide is visible at once; only later slides play the entrance. */
+.k .hv .hs.on.first { animation: none; }
+.k .hv .first p.hk1 { animation: foil-text 7s linear infinite, in .9s cubic-bezier(.2, .8, .2, 1) both; }
+.k .hv .first p.jp, .k .hv .first .bt { animation: in .9s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes foil-text { to { background-position: -200% 0; } }
+
+@media (max-width: 820px) {
+  .k .dk a, .k .pc .ht { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+[data-motion='off'] .k *, [data-motion='off'] .k *::before, [data-motion='off'] .k *::after { animation: none !important; transition: none !important; }
+
+/* Pieces the live store needs on top of the design */
+.k .hx p.hk1 { max-width: none; margin: 0; text-align: inherit; font: 700 124px/.84 var(--serif); letter-spacing: -.03em; font-variant-numeric: lining-nums; }
+.k .hv .ht1 p.hk1 { animation: shim 7s linear infinite, up1 .9s .12s cubic-bezier(.2, .8, .2, 1) both; padding-bottom: .12em; }
+.k .hx h1.say { font: 500 17px/1.4 var(--sans); letter-spacing: 0; color: #FFE9B0; margin-bottom: 12px; animation: none; }
+.k .pb .hkb { font: 600 27px/1.2 var(--serif); color: #FFE9B0; max-width: none; margin-top: 8px; }
+.k .j { hyphens: auto; -webkit-hyphens: auto; }
+.k .sold { color: var(--soft); font-size: 14px; font-weight: 500; }
+.k .err { color: #A3173A; font-size: 14px; font-weight: 500; margin-top: 5px; display: block; }
+.k .note { background: #FDE9EA; border: 1px solid #E5A9B2; color: #7A1830; border-radius: 12px; padding: 13px 16px; font-weight: 500; }
+.k [aria-invalid='true'] { border-color: #A3173A; }
+.k .bt:disabled, .k .ob:disabled { opacity: .6; cursor: default; }
+.k .skip { position: absolute; left: 12px; top: -60px; z-index: 70; background: var(--wd); color: #FFE9B0; padding: 12px 18px; border-radius: 10px; }
+.k .skip:focus { top: 12px; }
+.k .old { color: var(--soft); text-decoration: line-through; font-weight: 400; font-size: .8em; margin-left: 8px; }
+.k .prose p + p { margin-top: 14px; }
+.k .prose h2, .k .prose h3 { margin: 30px 0 10px; }
+.k .spec { width: 100%; border-collapse: collapse; margin: 0 0 18px; color: var(--soft); }
+.k .spec th, .k .spec td { text-align: left; padding: 8px 0; border-bottom: 1px solid #EBDDB8; font-weight: 400; }
+.k .spec th { width: 38%; font-weight: 500; color: var(--ink); }
+.k .ch a[aria-current] { background: var(--w); color: #FFE9B0; border-color: var(--w); }
+.k .vis { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.k .more-hidden { display: none; }
+.k .about { max-width: 820px; margin: 0 auto; padding-top: 64px; }
+.k .th button[hidden] { display: none; }
+@media (max-width: 820px) {
+  .k .hx p.hk1 { font-size: 74px; margin: 0; min-height: 1.68em; }
+  .k .hx h1.say { font-size: 15px; margin-bottom: 6px; }
+  .k .ht1 h1.say { min-height: 0; }
+  .k .pb .hkb { font-size: 23px; }
+}
+.k dialog.menu { border: 0; padding: 0; margin: 0; width: 100%; max-width: none; height: 100%; max-height: none; background: var(--wd); }
+.k dialog.menu .mn { min-height: 100%; }
+.k dialog.menu::backdrop { background: rgba(44, 4, 13, .6); }
+.k .pb.gd { background: radial-gradient(60% 130% at 50% 0, #B9812B, #7A4C12 55%, #3F2407); }
+.k .th [aria-pressed='true'] .pb1::after { animation-duration: var(--secs, 5s); }
+.k .cell { display: grid; min-width: 0; }
+.k .tl::after { right: auto; width: calc(25% * var(--at, 0)); }
+@media (max-width: 820px) { .k .tl::after { width: 3px; bottom: auto; height: calc((100% - 58px) / 3 * var(--at, 0)); } }
+.k .bx .bt:disabled, .k .dbx .bt:disabled { opacity: 1; }
+.k .bx h2, .k .dbx h2 { text-wrap: balance; }
+@media (min-width: 821px) { .k .hv .hx { top: 112px; } .k .hx p.hk1 { font-size: 116px; } }
+@media (max-width: 820px) {
+  .k .fl { display: flex; }
+  .k .fl select { width: auto; margin-top: 0; }
+  .k .pb h1 { padding-inline: 14px; }
+}

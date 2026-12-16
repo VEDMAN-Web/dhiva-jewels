@@ -64,3 +64,9 @@ type Admin = { id; name; email; role: 'owner'|'editor'; active: boolean }
 
 `Field = { key, label, help?, kind: 'text'|'longtext'|'number'|'toggle'|'select'|'image'|'link'|'color'|'products'|'collection'|'collections'|'posts'|'list', options?: {value,label}[], fields?: Field[] /* for list */, max?: number, required?: boolean }`
 Values: image -> Img, link -> `{label,href}`, products/posts/collections -> slug[], collection -> slug, list -> object[].
+
+## Notes added while building the admin
+- On a full save (PUT), an optional value that is left out keeps its old value. Send `null` to clear it (`mrp`, `image`, `rule`).
+- `POST /admin/welcome` `{ code, password }`: the one-time owner link. Answers like `/admin/login`.
+- `Post` also has `order`, changed with `/admin/posts/reorder`.
+- The store allows only the admin address to show it in a frame (set in `deploy/nginx-store.conf`).

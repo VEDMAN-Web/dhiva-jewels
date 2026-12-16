@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-const str = (max, message) => z.string().trim().max(max, message ?? `Keep this under ${max} letters`);
+const str = (max, message) => z.string({ error: 'Please fill this in' }).trim().max(max, message ?? `Keep this under ${max} letters`);
 const req = (max) => str(max).min(1, 'Please fill this in');
 export const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'Use small letters, numbers and dashes only').max(90);
 const safeHref = z.string().trim().max(300).regex(/^(\/(?!\/)|https:\/\/|tel:|mailto:|#)/, 'Start with / for a page on this site, or https://');
@@ -62,7 +62,7 @@ const phone = z.string().transform((s) => s.replace(/\D/g, '').replace(/^(?:0|91
 export const Items = z.array(z.object({ slug, qty: z.number().int().min(1).max(20) })).min(1, 'Your bag is empty').max(40);
 export const NewOrder = z.object({
   items: Items, note: str(500).default(''), method: z.enum(['cod']),
-  customer: z.object({ name: req(80), phone, house: req(200), landmark: str(120).default(''), pincode: z.string().trim().regex(/^[1-9]\d{5}$/, 'Enter a 6 digit pincode'), city: req(60), state: req(60) }),
+  customer: z.object({ name: req(80), phone, house: req(200), landmark: str(120).default(''), pincode: z.string().trim().regex(/^[1-9]\d{5}$/, 'Enter a 6 digit pincode'), city: req(60), state: z.string({ error: 'Choose your state' }).trim().min(1, 'Choose your state').max(60) }),
 });
 export const Track = z.object({ number: z.string().trim().toUpperCase().max(20), phone });
 export const Subscribe = z.object({ phone, source: str(40).default('site') });
