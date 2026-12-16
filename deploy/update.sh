@@ -50,7 +50,7 @@ web() { # name, repo, version, folder, folder levels to drop, trial port, live p
   as cp -r "$b/.next/standalone" "$r" &&
   as mkdir -p "$r/.next" && as cp -r "$b/.next/static" "$r/.next/static" &&
   { [ ! -d "$b/public" ] || as cp -r "$b/public" "$r/public"; } &&
-  as cp -rn "$b/.next/static/." "$D/static/$1/" &&   # older files stay, so pages people already have open keep working
+  as cp -r --update=none "$b/.next/static/." "$D/static/$1/" &&   # older files stay, so pages people already have open keep working
   rm -rf "$b" &&
   trial "$r" "$D/env/$1.env" "$6" "$8" &&
   switch "$1" "$r" "$3" "http://127.0.0.1:$7$8"
