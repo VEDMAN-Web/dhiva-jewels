@@ -49,7 +49,7 @@
 .k .note { background: #FDE9EA; border: 1px solid #E5A9B2; color: #7A1830; border-radius: 12px; padding: 13px 16px; font-weight: 500; }
 .k [aria-invalid='true'] { border-color: #A3173A; }
 .k .bt:disabled, .k .ob:disabled { opacity: .6; cursor: default; }
-.k .skip { position: absolute; left: 12px; top: -60px; z-index: 70; background: var(--wd); color: #FFE9B0; padding: 12px 18px; border-radius: 10px; }
+.k .skip { position: absolute; left: 12px; top: -80px; z-index: 70; background: var(--wd); color: #FFE9B0; padding: 12px 18px; border-radius: 10px; }
 .k .skip:focus { top: 12px; }
 .k .old { color: var(--soft); text-decoration: line-through; font-weight: 400; font-size: .8em; margin-left: 8px; }
 .k .prose p + p { margin-top: 14px; }
