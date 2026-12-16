@@ -1,3 +1,4 @@
+import Smooth from '@/components/Smooth';
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import Link from 'next/link';
@@ -37,6 +38,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
             </div>
           </div></header>
           <main id="main">{children}</main>
+          <Smooth />
           <footer className="ft"><div className="w fg">
             <div><Link className="lo foil" href="/" style={{ display: 'inline-block' }}>dhiva</Link><p className="j" lang="en-GB" style={{ marginTop: 8, maxWidth: 340 }}>{s.footerText}</p></div>
             {s.footer.map((f) => <div key={f.title}><h2>{f.title}</h2><ul>{f.links.map((l) => <li key={l.href + l.label}><Link href={l.href} prefetch={false}>{l.label}</Link></li>)}{f.title === s.footer.at(-1)?.title && s.instagram && <li><a href={s.instagram} rel="me noopener">Instagram</a></li>}{f.title === s.footer.at(-1)?.title && s.whatsapp && <li><a href={`https://wa.me/${s.whatsapp}`} rel="noopener">WhatsApp</a></li>}</ul></div>)}

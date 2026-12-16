@@ -3096,8 +3096,8 @@ body {
 }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .k .hd:has(+ main > .hero:first-child),
-    .k .hd:has(+ main > .pb:first-child) {
+    .k .hd:has(+ main > .hero:first-child)::before,
+    .k .hd:has(+ main > .pb:first-child)::before {
       animation: glass linear both;
       animation-timeline: scroll();
       animation-range: 0 220px;

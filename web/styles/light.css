@@ -21,7 +21,8 @@
 .k .hv .hx .bt { animation: up1 .9s .38s cubic-bezier(.2, .8, .2, 1) both; }
 
 /* Behind these there is only a soft plain colour, so blurring it changes nothing. */
-.k .pc, .k .dr .pc, .k .pn, .k .bigpk button, .k .ra button, .k .bc1, .k .sv, .k .sg .fm { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.k .pc, .k .dr .pc, .k .pn, .k .bigpk button, .k .ra button, .k .bc1, .k .sv, .k .sg .fm, .k .dk a, .k .pc .ht, .k .bo { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.k .pc .ht { background: rgba(255, 253, 247, .86); }
 
 /* Sections off screen are not drawn, which also pauses their animations. */
 @supports (overflow-clip-margin: 60px) {
@@ -35,9 +36,6 @@
 .k .hv .first p.jp, .k .hv .first .bt { animation: in .9s cubic-bezier(.2, .8, .2, 1) both; }
 @keyframes foil-text { to { background-position: -200% 0; } }
 
-@media (max-width: 820px) {
-  .k .dk a, .k .pc .ht { -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
 [data-motion='off'] .k *, [data-motion='off'] .k *::before, [data-motion='off'] .k *::after { animation: none !important; transition: none !important; }
 
 /* Pieces the live store needs on top of the design */
@@ -93,24 +91,35 @@
 
 /* Hero colour change: the new colour spreads out from behind the model, like light through coloured glass. */
 .k .hb.new { animation: show 1.2s 1s ease-in-out both; }
-.k .hw { position: absolute; left: 74%; top: 46%; width: 280vmax; aspect-ratio: 1; margin: -140vmax 0 0 -140vmax; border-radius: 50%; opacity: 0; animation: spread 2.6s cubic-bezier(.45, .05, .35, 1) both; }
+.k .hw { position: absolute; left: 74%; top: 46%; width: 28vmax; aspect-ratio: 1; margin: -14vmax 0 0 -14vmax; will-change: transform; border-radius: 50%; opacity: 0; animation: spread 2.6s cubic-bezier(.45, .05, .35, 1) both; }
 .k .hw.w0 { background: radial-gradient(closest-side, #8e1c39, #8e1c39 24%, #5a0d20 66%, transparent); }
 .k .hw.w1 { background: radial-gradient(closest-side, #1f6b53, #1f6b53 24%, #0d3a2d 66%, transparent); }
 .k .hw.w2 { background: radial-gradient(closest-side, #b9812b, #b9812b 24%, #7a4c12 66%, transparent); }
 @keyframes show { from { opacity: 0; } }
-@keyframes spread { from { opacity: 1; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
+@keyframes spread { from { opacity: 1; transform: scale(0); } to { opacity: 1; transform: scale(10); } }
 
 /* Glass bar at the top, and the one at the bottom on phones. Over the hero it is clear glass, so it takes the colour behind it.
    Further down the page it is tinted in the same colour as the hero, so the words on it stay easy to read. */
 @property --bar { syntax: '<color>'; inherits: true; initial-value: #4b0a18; }
-.k { --bar: #4b0a18; transition: --bar 1.8s; }
-.k:has(.hv.t1, .pb.g) { --bar: #0a2f24; }
-.k:has(.hv.t2) { --bar: #4f2d07; }
+.k .hd, .k .tb { --bar: #4b0a18; transition: --bar 1.8s; }
+.k:has(.hv.t1, .pb.g) :is(.hd, .tb) { --bar: #0a2f24; }
+.k:has(.hv.t2) :is(.hd, .tb) { --bar: #4f2d07; }
 .k .hd, .k .hd.in {
-  background: linear-gradient(140deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .05) 45%, rgba(255, 255, 255, .11)), color-mix(in srgb, var(--bar) 86%, transparent);
-  -webkit-backdrop-filter: blur(18px) saturate(1.35); backdrop-filter: blur(18px) saturate(1.35);
+  background: none;
+  -webkit-backdrop-filter: blur(14px) saturate(1.5); backdrop-filter: blur(14px) saturate(1.5);
   border-color: rgba(255, 240, 205, .4);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -1px 0 rgba(255, 255, 255, .12), 0 18px 40px -24px rgba(0, 0, 0, .6);
 }
-@keyframes glass { from { background-color: color-mix(in srgb, var(--bar) 45%, transparent); } to { background-color: color-mix(in srgb, var(--bar) 86%, transparent); } }
-.k .tb.glass { background: linear-gradient(140deg, rgba(255, 255, 255, .16), transparent 55%, rgba(255, 255, 255, .1)), color-mix(in srgb, var(--bar) 82%, transparent); }
+/* The tint is a layer of its own, so getting darker while scrolling costs nothing. */
+.k .hd::before { content: ''; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: var(--bar); opacity: .96; }
+.k .hd .hr { border-radius: inherit; background: linear-gradient(140deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .03) 45%, rgba(255, 255, 255, .09)); }
+@keyframes glass { from { opacity: .45; } to { opacity: .96; } }
+/* Once the page has moved past the first screen the bar is nearly solid, so the blur behind it can be switched off. */
+.k .hd.past { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.k .tb.glass { background: linear-gradient(140deg, rgba(255, 255, 255, .16), transparent 55%, rgba(255, 255, 255, .1)), color-mix(in srgb, var(--bar) 95%, transparent); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* Only the fade at the foot of the hero photo follows the slide colour, so nothing else is recalculated while it changes. */
+.k .hero.hv, .k .hero.hv.t1, .k .hero.hv.t2 { transition: none; }
+.k .hv::after { --c: #3a0611; transition: --c 1.4s .3s; }
+.k .hv.t1::after { --c: #0a2c22; }
+.k .hv.t2::after { --c: #4a2b09; }

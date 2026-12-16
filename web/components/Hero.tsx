@@ -42,7 +42,7 @@ export default function Hero({ slides, heading, seconds, tiles, children }: { sl
     <section ref={root} className={`hero s2 hv ${mood[s.mood]}`} aria-roledescription="carousel" aria-label="Featured looks"
       onTouchStart={(e) => { touch.current = e.changedTouches[0].clientX; }} onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - touch.current; if (many && Math.abs(d) > 45) go(now.i + (d < 0 ? 1 : -1)); }}>
       {was && <div className={`hb ${was.replace('t', 'b')}`} />}
-      {was && <div key={`w${now.i}`} className={`hw ${mood[s.mood].replace('t', 'w')}`} />}
+      {was && <div key={`w${now.i}`} className={`hw ${mood[s.mood].replace('t', 'w')}`} onAnimationEnd={(e) => { e.currentTarget.hidden = true; }} />}
       <div key={`b${now.i}`} className={`hb ${mood[s.mood].replace('t', 'b')} ${was ? 'new' : ''}`} />
       <div className="af" />
       <div className="hi">

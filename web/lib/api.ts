@@ -20,9 +20,9 @@ export const getProducts = cache(async () => (await get<Product[]>('/products', 
 export const getCollections = cache(async () => (await get<Collection[]>('/collections', ['collections', 'products'])) ?? []);
 export const getCollection = cache((slug: string) => get<Collection>(`/collections/${encodeURIComponent(slug)}`, ['collections', `collection:${slug}`]));
 export const getCollectionProducts = cache((slug: string) => get<Product[]>(`/products?collection=${encodeURIComponent(slug)}`, ['products', 'collections']));
-export const getProduct = cache((slug: string) => get<Product>(`/products/${encodeURIComponent(slug)}`, [`product:${slug}`]));
+export const getProduct = cache((slug: string) => get<Product>(`/products/${encodeURIComponent(slug)}`, ['products', `product:${slug}`]));
 export const getPosts = cache(async () => (await get<Post[]>('/posts', ['posts'])) ?? []);
-export const getPost = cache((slug: string) => get<Post>(`/posts/${encodeURIComponent(slug)}`, [`post:${slug}`]));
+export const getPost = cache((slug: string) => get<Post>(`/posts/${encodeURIComponent(slug)}`, ['posts', `post:${slug}`]));
 
 export async function pick(slugs: string[]) {
   const all = new Map((await getProducts()).map((p) => [p.slug, p]));

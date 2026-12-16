@@ -197,7 +197,7 @@ router.put('/orders/:id', async (req, res) => {
       const change = held(old.status) && !held(status) ? 1 : !held(old.status) && held(status) ? -1 : 0;
       if (change) {
         await Promise.all(old.items.map((i) => db.collection('products').updateOne({ slug: i.slug }, [{ $set: { stock: { $max: [0, { $add: ['$stock', change * i.qty] }] } } }])));
-        refreshStore('products');
+        refreshStore('products', ...old.items.map((i) => `product:${i.slug}`));
       }
     }
   }
