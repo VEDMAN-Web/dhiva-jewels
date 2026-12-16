@@ -24,7 +24,7 @@
 
 /* The first slide is visible at once; only later slides play the entrance. */
 .k .hv .hs.on.first { animation: none; }
-.k .hv .first p.hk1 { animation: foil-text 7s linear infinite, in .9s cubic-bezier(.2, .8, .2, 1) both; }
+.k .hv .ht1.first p.hk1 { animation: foil-text 7s linear infinite, in .9s cubic-bezier(.2, .8, .2, 1) both; }
 .k .hv .first p.jp, .k .hv .first .bt { animation: in .9s cubic-bezier(.2, .8, .2, 1) both; }
 @keyframes foil-text { to { background-position: -200% 0; } }
 
