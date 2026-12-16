@@ -1,0 +1,1023 @@
+{
+ "products": [
+  {
+   "slug": "coin-layers",
+   "name": "Coin layers",
+   "sku": "DH-001",
+   "hook": "Layers done for you",
+   "description": "Fine chains with a round coin charm that falls lowest. It fills a deep neckline nicely and saves you ten minutes in front of the mirror.",
+   "price": 549,
+   "category": "necklaces",
+   "collections": [
+    "party-wear",
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "coin-layers-1",
+    "coin-layers-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "dew-drop-studs",
+   "name": "Dew drop studs",
+   "sku": "DH-002",
+   "hook": "Small drop, big shine",
+   "description": "Smooth drop studs with a high shine, in a size that works from a morning class to a late dinner. Change the outfit and keep the earrings on.",
+   "price": 249,
+   "category": "earrings",
+   "collections": [
+    "college-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "dew-drop-studs-1",
+    "dew-drop-studs-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "twist-bangle",
+   "name": "Twist bangle",
+   "sku": "DH-003",
+   "hook": "One twist, done",
+   "description": "Gold colour strands twisted with a line of sparkle. It looks like three bangles worn together and goes on as one.",
+   "price": 549,
+   "category": "bracelets",
+   "collections": [
+    "party-wear",
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "twist-bangle-1",
+    "twist-bangle-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "pearl-charm-hoops",
+   "name": "Pearl charm hoops",
+   "sku": "DH-004",
+   "hook": "Pearls, thoda modern",
+   "description": "Gold colour hoops with a single pearl charm hanging from each. Dressy enough for a family lunch and easy enough for jeans the next day.",
+   "price": 349,
+   "category": "earrings",
+   "collections": [
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "pearl-charm-hoops-1",
+    "pearl-charm-hoops-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "leaf-cuff",
+   "name": "Leaf cuff",
+   "sku": "DH-005",
+   "hook": "Patta patta shine",
+   "description": "A slim branch of leaves that wraps around the wrist. It is light, a little wild, and looks lovely with flowing sleeves pushed up.",
+   "price": 499,
+   "category": "bracelets",
+   "collections": [
+    "party-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "leaf-cuff-1",
+    "leaf-cuff-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "five-coin-necklace",
+   "name": "Five coin necklace",
+   "sku": "DH-006",
+   "hook": "Five coins, zero effort",
+   "description": "Five small coins sit along a fine chain, just below the collarbone. They show under an open shirt collar and hold their own over a plain round neck tee.",
+   "price": 449,
+   "category": "necklaces",
+   "collections": [
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "five-coin-necklace-1",
+    "five-coin-necklace-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "pearl-drop-hoops",
+   "name": "Pearl drop hoops",
+   "sku": "DH-007",
+   "hook": "Hoops with a little drama",
+   "description": "A small hoop with a smooth drop that swings when you turn your head. Wear it with tied-up hair, a kurta or the blazer you keep for meetings.",
+   "price": 299,
+   "category": "earrings",
+   "collections": [
+    "college-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "pearl-drop-hoops-1",
+    "pearl-drop-hoops-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "sparkle-heart-ring",
+   "name": "Sparkle heart ring",
+   "sku": "DH-008",
+   "hook": "Dil hai ungli pe",
+   "description": "A heart covered in small stones, sitting right on top of the finger. One ring is plenty, so keep the rest of the hand bare.",
+   "price": 249,
+   "category": "rings",
+   "collections": [
+    "party-wear",
+    "gifts"
+   ],
+   "tone": "gold",
+   "images": [
+    "sparkle-heart-ring-1",
+    "sparkle-heart-ring-2"
+   ],
+   "stock": 25,
+   "isNew": true,
+   "details": []
+  },
+  {
+   "slug": "beaded-bangle",
+   "name": "Beaded bangle",
+   "sku": "DH-009",
+   "hook": "Stack it up",
+   "description": "A slim bangle made of small round beads. Buy one for a quiet wrist or three for a happy noise each time you reach for your phone.",
+   "price": 299,
+   "category": "bracelets",
+   "collections": [
+    "college-wear",
+    "gifts"
+   ],
+   "tone": "gold",
+   "images": [
+    "beaded-bangle-1",
+    "beaded-bangle-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "little-hearts",
+   "name": "Little hearts",
+   "sku": "DH-010",
+   "hook": "Chhote dil, full pyaar",
+   "description": "Little hearts hang along a fine silver colour chain. Sweet with a strappy top, and a safe gift for the friend who finds most jewellery too loud.",
+   "price": 399,
+   "category": "necklaces",
+   "collections": [
+    "college-wear",
+    "gifts"
+   ],
+   "tone": "silver",
+   "images": [
+    "little-hearts-1",
+    "little-hearts-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "paper-link-chain",
+   "name": "Paper link chain",
+   "sku": "DH-011",
+   "hook": "Chain, but cooler",
+   "description": "Long paper clip links in a light gold colour. It sits flat on the skin, so wear it alone or layer a finer chain above it for an evening out.",
+   "price": 399,
+   "category": "necklaces",
+   "collections": [
+    "office-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "paper-link-chain-1",
+    "paper-link-chain-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "slim-huggies",
+   "name": "Slim huggies",
+   "sku": "DH-012",
+   "hook": "Put on and forget",
+   "description": "Slim hoops that sit close to the ear and stay clear of your hair, your dupatta and your earphones. The pair you will reach for on a rushed morning.",
+   "price": 249,
+   "category": "earrings",
+   "collections": [
+    "office-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "slim-huggies-1",
+    "slim-huggies-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "knot-bangle",
+   "name": "Knot bangle",
+   "sku": "DH-013",
+   "hook": "Tie the look together",
+   "description": "A slim bangle with a soft knot in the middle. Wear it alone beside a watch, or stack it with plain bangles when you want a fuller wrist.",
+   "price": 449,
+   "category": "bracelets",
+   "collections": [
+    "office-wear",
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "knot-bangle-1",
+    "knot-bangle-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "pearl-studs",
+   "name": "Pearl studs",
+   "sku": "DH-014",
+   "hook": "The pair you will repeat",
+   "description": "Classic round pearl studs. They go to interviews, weddings and the grocery store, and they look right in all three places.",
+   "price": 199,
+   "category": "earrings",
+   "collections": [
+    "office-wear",
+    "college-wear",
+    "gifts"
+   ],
+   "tone": "gold",
+   "images": [
+    "pearl-studs-1",
+    "pearl-studs-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "filigree-heart",
+   "name": "Filigree heart",
+   "sku": "DH-015",
+   "hook": "Dadi approved",
+   "description": "A heart filled with fine, lace-like patterns that remind you of the pieces in your grandmother’s box. Try it with a white shirt and blue jeans.",
+   "price": 449,
+   "category": "necklaces",
+   "collections": [
+    "wedding-guest",
+    "gifts"
+   ],
+   "tone": "gold",
+   "images": [
+    "filigree-heart-1",
+    "filigree-heart-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "moon-layers",
+   "name": "Moon layers",
+   "sku": "DH-016",
+   "hook": "Chaand on a chain",
+   "description": "Layered chains with a small moon on the longest one. You get the stacked look in one go, with nothing to match up or untangle before you leave.",
+   "price": 599,
+   "category": "necklaces",
+   "collections": [
+    "party-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "moon-layers-1",
+    "moon-layers-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "twin-stone-ring",
+   "name": "Twin stone ring",
+   "sku": "DH-017",
+   "hook": "Two stones, one mood",
+   "description": "Two small stones sit side by side on a slim band. Light on the finger, easy to stack, and pretty in every chai photo you take this week.",
+   "price": 249,
+   "category": "rings",
+   "collections": [
+    "college-wear",
+    "gifts"
+   ],
+   "tone": "gold",
+   "images": [
+    "twin-stone-ring-1",
+    "twin-stone-ring-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "patterned-bangle",
+   "name": "Patterned bangle",
+   "sku": "DH-018",
+   "hook": "Purana pattern, new wrist",
+   "description": "A bangle with fine patterns all the way round. It has the feel of an old family piece and the ease of something you picked up last week.",
+   "price": 499,
+   "category": "bracelets",
+   "collections": [
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "patterned-bangle-1",
+    "patterned-bangle-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "tennis-bracelet",
+   "name": "Tennis bracelet",
+   "sku": "DH-019",
+   "hook": "Full shine, soft price",
+   "description": "A line of small stones that runs all the way round the wrist. Wear it with a sari, a black dress or the hoodie you live in on Sundays.",
+   "price": 499,
+   "category": "bracelets",
+   "collections": [
+    "office-wear",
+    "party-wear"
+   ],
+   "tone": "silver",
+   "images": [
+    "tennis-bracelet-1",
+    "tennis-bracelet-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "egg-drop-earrings",
+   "name": "Egg drop earrings",
+   "sku": "DH-020",
+   "hook": "Smooth talkers",
+   "description": "Rounded drops with a soft shine that sit just under the ear. They look best with hair tucked back and a neckline that is not too busy.",
+   "price": 299,
+   "category": "earrings",
+   "collections": [
+    "party-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "egg-drop-earrings-1",
+    "egg-drop-earrings-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "four-ring-stack",
+   "name": "Four ring stack",
+   "sku": "DH-021",
+   "hook": "Ek nahi, chaar",
+   "description": "Four slim rings to wear together on one hand or split across two. Mix them with the ring you already love and nobody will guess which came first.",
+   "price": 399,
+   "category": "rings",
+   "collections": [],
+   "tone": "gold",
+   "images": [
+    "four-ring-stack-1",
+    "four-ring-stack-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "link-bracelet",
+   "name": "Link bracelet",
+   "sku": "DH-022",
+   "hook": "Wrist pe swag",
+   "description": "Open links that move with your hand and catch the light while you talk. Pair it with the paper link chain if you like your jewellery to match.",
+   "price": 349,
+   "category": "bracelets",
+   "collections": [
+    "college-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "link-bracelet-1",
+    "link-bracelet-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "heart-charm",
+   "name": "Heart charm",
+   "sku": "DH-023",
+   "hook": "Dil pe mat lo, gale pe lo",
+   "description": "A little heart charm on a slim chain. Give it to your best friend, or buy it for yourself on a day that needs something nice in it.",
+   "price": 349,
+   "category": "necklaces",
+   "collections": [
+    "college-wear",
+    "gifts"
+   ],
+   "tone": "gold",
+   "images": [
+    "heart-charm-1",
+    "heart-charm-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "single-pearl",
+   "name": "Single pearl",
+   "sku": "DH-024",
+   "hook": "One pearl. Bas.",
+   "description": "A single pearl on a fine chain. Wear it to work with a shirt, then to dinner with the same shirt and one more button open.",
+   "price": 299,
+   "category": "necklaces",
+   "collections": [
+    "office-wear",
+    "gifts"
+   ],
+   "tone": "silver",
+   "images": [
+    "single-pearl-1",
+    "single-pearl-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "three-band-set",
+   "name": "Three band set",
+   "sku": "DH-025",
+   "hook": "Teen ka jaadu",
+   "description": "Three plain bands that go with every other ring you own. Wear all three on one finger, or share them across your hand.",
+   "price": 299,
+   "category": "rings",
+   "collections": [
+    "office-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "three-band-set-1",
+    "three-band-set-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "sparkle-bracelet",
+   "name": "Sparkle bracelet",
+   "sku": "DH-026",
+   "hook": "Catches every light",
+   "description": "A fine bracelet dotted with sparkle from end to end. Wear it next to a watch or a plain bangle and let it do its work each time you move your hand.",
+   "price": 499,
+   "category": "bracelets",
+   "collections": [
+    "college-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "sparkle-bracelet-1",
+    "sparkle-bracelet-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "petal-pearls",
+   "name": "Petal pearls",
+   "sku": "DH-027",
+   "hook": "Phool aur moti",
+   "description": "Petal shapes holding small pearls. They sit between sweet and dressy, so they suit a chikankari kurta as well as a satin slip dress.",
+   "price": 399,
+   "category": "earrings",
+   "collections": [
+    "party-wear",
+    "wedding-guest"
+   ],
+   "tone": "gold",
+   "images": [
+    "petal-pearls-1",
+    "petal-pearls-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "marble-bar-layers",
+   "name": "Marble bar layers",
+   "sku": "DH-028",
+   "hook": "Layers with a twist",
+   "description": "A marble look bar and fine chains, already layered for you. It brightens a plain black top and sits neatly inside a shirt collar.",
+   "price": 499,
+   "category": "necklaces",
+   "collections": [],
+   "tone": "gold",
+   "images": [
+    "marble-bar-layers-1",
+    "marble-bar-layers-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "curb-chain-ring",
+   "name": "Curb chain ring",
+   "sku": "DH-029",
+   "hook": "Thoda attitude",
+   "description": "A curb chain pattern turned into a ring. It gives bare hands some edge and sits well beside a thin band on the next finger.",
+   "price": 199,
+   "category": "rings",
+   "collections": [
+    "college-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "curb-chain-ring-1",
+    "curb-chain-ring-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "bar-bracelet",
+   "name": "Bar bracelet",
+   "sku": "DH-030",
+   "hook": "Keep it simple",
+   "description": "A smooth bar on a fine chain that rests flat on the wrist. Wear it beside a watch or alone with rolled-up shirt sleeves.",
+   "price": 299,
+   "category": "bracelets",
+   "collections": [
+    "office-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "bar-bracelet-1",
+    "bar-bracelet-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "tiny-disc-necklace",
+   "name": "Tiny disc necklace",
+   "sku": "DH-031",
+   "hook": "Quiet and always noticed",
+   "description": "One tiny disc on a fine silver colour chain. It is the necklace for days when you want something at the neck but nothing to think about.",
+   "price": 299,
+   "category": "necklaces",
+   "collections": [
+    "office-wear"
+   ],
+   "tone": "silver",
+   "images": [
+    "tiny-disc-necklace-1",
+    "tiny-disc-necklace-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "pink-stone-ring",
+   "name": "Pink stone ring",
+   "sku": "DH-032",
+   "hook": "Ek line of sparkle",
+   "description": "A row of pale pink stones between two fine lines of shine. Wear it when your nails are done and you want people to look.",
+   "price": 249,
+   "category": "rings",
+   "collections": [
+    "party-wear"
+   ],
+   "tone": "silver",
+   "images": [
+    "pink-stone-ring-1",
+    "pink-stone-ring-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "wide-band-set",
+   "name": "Wide band set",
+   "sku": "DH-033",
+   "hook": "Bold wali ring",
+   "description": "Wide bands that cover more of the finger and need no company. Wear one on its own, or both together when the outfit is plain.",
+   "price": 349,
+   "category": "rings",
+   "collections": [
+    "office-wear"
+   ],
+   "tone": "gold",
+   "images": [
+    "wide-band-set-1",
+    "wide-band-set-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  },
+  {
+   "slug": "double-tennis",
+   "name": "Double tennis",
+   "sku": "DH-034",
+   "hook": "Double the sparkle",
+   "description": "Two fine lines of stones in one bracelet. It looks like a careful stack, though all you did was close a single clasp.",
+   "price": 549,
+   "category": "bracelets",
+   "collections": [
+    "party-wear",
+    "wedding-guest"
+   ],
+   "tone": "silver",
+   "images": [
+    "double-tennis-1",
+    "double-tennis-2"
+   ],
+   "stock": 25,
+   "isNew": false,
+   "details": []
+  }
+ ],
+ "posts": [
+  {
+   "slug": "how-to-layer-necklaces-without-tangling",
+   "topic": "Styling",
+   "title": "Layer necklaces without the knots",
+   "hook": "Teen chain, zero tangle.",
+   "image": "blog-layered",
+   "pos": "50% 18%",
+   "products": [
+    "moon-layers",
+    "paper-link-chain",
+    "five-coin-necklace",
+    "marble-bar-layers",
+    "coin-layers"
+   ],
+   "collection": "necklaces",
+   "blocks": [
+    {
+     "heading": "Start with the shortest",
+     "text": "Put on the chain that sits closest to your neck first. Add a longer one below it, and keep a gap of about two fingers between them. When every chain has its own space, each one shows and they stop climbing over each other."
+    },
+    {
+     "heading": "Mix the thickness",
+     "text": "Two thin chains of the same kind twist together by lunch. Pair a fine one with a chunky link, or add a small charm to the longest chain. The extra weight keeps it hanging straight all day."
+    },
+    {
+     "heading": "Match the neckline",
+     "text": "A deep neck can take three layers. A round neck looks best with two that fall over the fabric. With a collared shirt, keep one short chain inside and leave the top button open."
+    },
+    {
+     "heading": "Take them off in order",
+     "text": "Open the longest one first and lay each chain flat. Close the clasp before you put it away, because an open clasp is what starts most knots."
+    }
+   ],
+   "tip": "In a hurry? Pick a necklace that comes already layered and skip the maths."
+  },
+  {
+   "slug": "office-wear-jewellery-guide",
+   "topic": "Styling",
+   "title": "Office mein kitni jewellery?",
+   "hook": "One bold piece. Baaki sab chup.",
+   "image": "office-look",
+   "pos": "60% 18%",
+   "products": [
+    "slim-huggies",
+    "single-pearl",
+    "wide-band-set",
+    "bar-bracelet",
+    "pearl-studs"
+   ],
+   "collection": "office-wear",
+   "blocks": [
+    {
+     "heading": "Choose one hero",
+     "text": "Pick the piece you want people to notice and keep the rest small. If the earrings are big, leave the neck bare. If you love the necklace, wear tiny studs."
+    },
+    {
+     "heading": "Think about the noise",
+     "text": "Bangles that clink on a laptop will annoy the whole row by noon. A single cuff or a slim bracelet gives the same shine and lets everyone work in peace."
+    },
+    {
+     "heading": "Keep a desk pair",
+     "text": "Leave a pair of hoops in your drawer. When a dinner plan turns up at six, swap your studs for them and you look like you planned it all week."
+    },
+    {
+     "heading": "Match the metal",
+     "text": "Look at your watch and your bag buckle. Wear the same tone in your jewellery and even a plain shirt looks put together."
+    }
+   ],
+   "tip": "Video call? Earrings do all the work, because that is all the camera sees."
+  },
+  {
+   "slug": "earrings-for-every-neckline",
+   "topic": "Styling",
+   "title": "Pick earrings by your neckline",
+   "hook": "Kurta ka gala dekho, phir jhumka.",
+   "image": "hero-low-light",
+   "pos": "50% 25%",
+   "products": [
+    "egg-drop-earrings",
+    "pearl-drop-hoops",
+    "petal-pearls",
+    "dew-drop-studs",
+    "pearl-charm-hoops"
+   ],
+   "collection": "earrings",
+   "blocks": [
+    {
+     "heading": "High neck or collar",
+     "text": "The neck is already busy, so let your ears take over. Long drops and wide hoops look lovely here, and you can leave the necklace at home."
+    },
+    {
+     "heading": "Deep or V neck",
+     "text": "You have room for a pendant, so keep the earrings medium. Small hoops or a pearl drop will frame your face without fighting the necklace."
+    },
+    {
+     "heading": "Boat neck and off shoulder",
+     "text": "This is the one for drama. Tie your hair up, wear the biggest earrings you own and leave your neck bare."
+    },
+    {
+     "heading": "Heavy dupatta",
+     "text": "Choose studs or close hoops. Anything long will catch on the fabric and you will spend the evening untangling it."
+    }
+   ],
+   "tip": "Not sure? Medium hoops go with every neckline on this list."
+  },
+  {
+   "slug": "how-to-keep-artificial-jewellery-shining",
+   "topic": "Care",
+   "title": "Make the shine last longer",
+   "hook": "Paani, pasina, perfume. Teeno se door.",
+   "image": "twist-bangle-2",
+   "pos": "50% 60%",
+   "products": [
+    "twist-bangle",
+    "patterned-bangle",
+    "beaded-bangle",
+    "leaf-cuff",
+    "three-band-set"
+   ],
+   "collection": "bracelets",
+   "blocks": [
+    {
+     "heading": "Jewellery goes on last",
+     "text": "Finish your cream, perfume and hairspray first and let them dry. These leave a film on the surface, and that film is what makes a piece look dull."
+    },
+    {
+     "heading": "Keep it away from water",
+     "text": "Take your pieces off before a bath, a swim or the gym. If they do get wet, dab them dry with a soft cloth and leave them out for a while before you put them away."
+    },
+    {
+     "heading": "Wipe after you wear",
+     "text": "Ten seconds with a dry cotton cloth is enough. Skip toothpaste, soap and lemon, however much your neighbour swears by them."
+    },
+    {
+     "heading": "Give each piece its own place",
+     "text": "Store every piece in its own box or a small zip bag. Less air means slower dulling, and chains that live alone never tangle."
+    }
+   ],
+   "tip": "A small packet of silica gel in the box helps in the monsoon."
+  },
+  {
+   "slug": "one-chain-three-outfits",
+   "topic": "Styling",
+   "title": "One chain, three outfits",
+   "hook": "Ek chain, poora hafta.",
+   "image": "paper-link-chain-2",
+   "pos": "55% 45%",
+   "products": [
+    "paper-link-chain",
+    "link-bracelet",
+    "heart-charm",
+    "tiny-disc-necklace",
+    "little-hearts"
+   ],
+   "collection": "necklaces",
+   "blocks": [
+    {
+     "heading": "Monday, white shirt",
+     "text": "Wear the chain over a buttoned-up white shirt, just under the collar. It turns the plainest thing in your cupboard into an outfit."
+    },
+    {
+     "heading": "Wednesday, cotton kurta",
+     "text": "Let it sit against the skin inside the neckline and add small studs. The links look modern next to block prints, and the mix feels like you."
+    },
+    {
+     "heading": "Saturday, black dress",
+     "text": "Add a finer chain above it and tie your hair back. Two layers and a red lip are enough for dinner."
+    }
+   ],
+   "tip": "Take a photo each time. You will have a full week of looks saved on your phone."
+  },
+  {
+   "slug": "jewellery-gift-ideas-for-her",
+   "topic": "Gifting",
+   "title": "Gift for her, no clue what she likes?",
+   "hook": "Panic mat karo. Yeh padho.",
+   "image": "heart-charm-2",
+   "pos": "42% 50%",
+   "products": [
+    "heart-charm",
+    "little-hearts",
+    "pearl-studs",
+    "sparkle-heart-ring",
+    "filigree-heart"
+   ],
+   "collection": "gifts",
+   "blocks": [
+    {
+     "heading": "Look at her photos",
+     "text": "Open the last ten pictures she posted. If she wears gold tones, buy gold. If her ears are always bare, skip earrings and choose a chain."
+    },
+    {
+     "heading": "Avoid sizes",
+     "text": "Rings need a size and guessing is risky. Necklaces, studs and open cuffs fit almost everyone, so start there."
+    },
+    {
+     "heading": "Small beats loud",
+     "text": "A fine heart or a single pearl is easy to wear the next day. A piece she wears every week is a better gift than one that waits for a wedding."
+    },
+    {
+     "heading": "Write the note",
+     "text": "Two honest lines in your own words will be kept longer than the box. Add it at checkout and we will place it inside."
+    }
+   ],
+   "tip": "Still stuck? Pick any 3 for ₹999 and let her choose her favourite."
+  }
+ ],
+ "alts": {
+  "coin-layers-1": "Coin layers in gold colour, close view",
+  "coin-layers-2": "Coin layers in gold colour, full view",
+  "dew-drop-studs-1": "Dew drop studs in gold colour, close view",
+  "dew-drop-studs-2": "Dew drop studs in gold colour, full view",
+  "twist-bangle-1": "Twist bangle in gold colour, close view",
+  "twist-bangle-2": "Twist bangle in gold colour, full view",
+  "pearl-charm-hoops-1": "Pearl charm hoops in gold colour, close view",
+  "pearl-charm-hoops-2": "Pearl charm hoops in gold colour, full view",
+  "leaf-cuff-1": "Leaf cuff in gold colour, close view",
+  "leaf-cuff-2": "Leaf cuff in gold colour, full view",
+  "five-coin-necklace-1": "Five coin necklace in gold colour, close view",
+  "five-coin-necklace-2": "Five coin necklace in gold colour, full view",
+  "pearl-drop-hoops-1": "Pearl drop hoops in gold colour, close view",
+  "pearl-drop-hoops-2": "Pearl drop hoops in gold colour, full view",
+  "sparkle-heart-ring-1": "Sparkle heart ring in gold colour, close view",
+  "sparkle-heart-ring-2": "Sparkle heart ring in gold colour, full view",
+  "beaded-bangle-1": "Beaded bangle in gold colour, close view",
+  "beaded-bangle-2": "Beaded bangle in gold colour, full view",
+  "little-hearts-1": "Little hearts in silver colour, close view",
+  "little-hearts-2": "Little hearts in silver colour, full view",
+  "paper-link-chain-1": "Paper link chain in gold colour, close view",
+  "paper-link-chain-2": "Paper link chain in gold colour, full view",
+  "slim-huggies-1": "Slim huggies in gold colour, close view",
+  "slim-huggies-2": "Slim huggies in gold colour, full view",
+  "knot-bangle-1": "Knot bangle in gold colour, close view",
+  "knot-bangle-2": "Knot bangle in gold colour, full view",
+  "pearl-studs-1": "Pearl studs in gold colour, close view",
+  "pearl-studs-2": "Pearl studs in gold colour, full view",
+  "filigree-heart-1": "Filigree heart in gold colour, close view",
+  "filigree-heart-2": "Filigree heart in gold colour, full view",
+  "moon-layers-1": "Moon layers in gold colour, close view",
+  "moon-layers-2": "Moon layers in gold colour, full view",
+  "twin-stone-ring-1": "Twin stone ring in gold colour, close view",
+  "twin-stone-ring-2": "Twin stone ring in gold colour, full view",
+  "patterned-bangle-1": "Patterned bangle in gold colour, close view",
+  "patterned-bangle-2": "Patterned bangle in gold colour, full view",
+  "tennis-bracelet-1": "Tennis bracelet in silver colour, close view",
+  "tennis-bracelet-2": "Tennis bracelet in silver colour, full view",
+  "egg-drop-earrings-1": "Egg drop earrings in gold colour, close view",
+  "egg-drop-earrings-2": "Egg drop earrings in gold colour, full view",
+  "four-ring-stack-1": "Four ring stack in gold colour, close view",
+  "four-ring-stack-2": "Four ring stack in gold colour, full view",
+  "link-bracelet-1": "Link bracelet in gold colour, close view",
+  "link-bracelet-2": "Link bracelet in gold colour, full view",
+  "heart-charm-1": "Heart charm in gold colour, close view",
+  "heart-charm-2": "Heart charm in gold colour, full view",
+  "single-pearl-1": "Single pearl in silver colour, close view",
+  "single-pearl-2": "Single pearl in silver colour, full view",
+  "three-band-set-1": "Three band set in gold colour, close view",
+  "three-band-set-2": "Three band set in gold colour, full view",
+  "sparkle-bracelet-1": "Sparkle bracelet in gold colour, close view",
+  "sparkle-bracelet-2": "Sparkle bracelet in gold colour, full view",
+  "petal-pearls-1": "Petal pearls in gold colour, close view",
+  "petal-pearls-2": "Petal pearls in gold colour, full view",
+  "marble-bar-layers-1": "Marble bar layers in gold colour, close view",
+  "marble-bar-layers-2": "Marble bar layers in gold colour, full view",
+  "curb-chain-ring-1": "Curb chain ring in gold colour, close view",
+  "curb-chain-ring-2": "Curb chain ring in gold colour, full view",
+  "bar-bracelet-1": "Bar bracelet in gold colour, close view",
+  "bar-bracelet-2": "Bar bracelet in gold colour, full view",
+  "tiny-disc-necklace-1": "Tiny disc necklace in silver colour, close view",
+  "tiny-disc-necklace-2": "Tiny disc necklace in silver colour, full view",
+  "pink-stone-ring-1": "Pink stone ring in silver colour, close view",
+  "pink-stone-ring-2": "Pink stone ring in silver colour, full view",
+  "wide-band-set-1": "Wide band set in gold colour, close view",
+  "wide-band-set-2": "Wide band set in gold colour, full view",
+  "double-tennis-1": "Double tennis in silver colour, close view",
+  "double-tennis-2": "Double tennis in silver colour, full view",
+  "hero-curly-updo": "Model with a curly updo, a gold colour choker and long earrings",
+  "hero-off-shoulder": "Model in an off-shoulder black dress with long statement earrings",
+  "hero-low-light": "Model in warm low light with round gold colour earrings",
+  "hero-wine-lehenga": "Model in a wine lehenga with a choker and maang tikka",
+  "hero-flower-earring": "Model with dramatic eye make-up and a flower earring",
+  "hero-sunglasses": "Curly haired model in sunglasses and pearl earrings in golden light",
+  "office-look": "Model in a black dress with gold colour bracelets",
+  "college-look": "Model in a white shirt holding a hat beside a large earring",
+  "date-night-look": "Model in a halter dress with long earrings",
+  "wedding-guest-look": "Model in a sari with a layered choker",
+  "silver-look": "Model with long curls in a silver embroidered blouse",
+  "story-portrait": "Model with long waves and small gold colour hoops",
+  "story-sari": "Model in a sea green sari with temple jewellery",
+  "blog-layered": "Model in red with layered gold colour jewellery"
+ },
+ "slug": {
+  "medal": "coin-layers",
+  "drop": "dew-drop-studs",
+  "satin": "twist-bangle",
+  "pearlh": "pearl-charm-hoops",
+  "leaf": "leaf-cuff",
+  "coins": "five-coin-necklace",
+  "hoop": "pearl-drop-hoops",
+  "hring": "sparkle-heart-ring",
+  "bead": "beaded-bangle",
+  "hearts": "little-hearts",
+  "link": "paper-link-chain",
+  "huggie": "slim-huggies",
+  "knot": "knot-bangle",
+  "pstud": "pearl-studs",
+  "filig": "filigree-heart",
+  "moon": "moon-layers",
+  "twin": "twin-stone-ring",
+  "engr": "patterned-bangle",
+  "tennis": "tennis-bracelet",
+  "egg": "egg-drop-earrings",
+  "stack": "four-ring-stack",
+  "linkb": "link-bracelet",
+  "heartc": "heart-charm",
+  "pearl1": "single-pearl",
+  "trio": "three-band-set",
+  "dots": "sparkle-bracelet",
+  "pearld": "petal-pearls",
+  "marble": "marble-bar-layers",
+  "curbr": "curb-chain-ring",
+  "plate": "bar-bracelet",
+  "disc": "tiny-disc-necklace",
+  "stone": "pink-stone-ring",
+  "band": "wide-band-set",
+  "tennis2": "double-tennis"
+ }
+}
