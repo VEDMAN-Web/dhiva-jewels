@@ -11,6 +11,7 @@ import { acceptInvite, checkPassword, hashPassword, login, publicAdmin, requireA
 import { deleteImage, saveImage, usedIn } from './media.js';
 import { refreshStore } from './store.js';
 import { getSettings } from './public.js';
+import { dayOf, onlineNow, trafficReport } from './traffic.js';
 
 export const router = Router();
 const NewPassword = z.string().min(10, 'Use at least 10 letters or numbers').max(200);
@@ -249,23 +250,27 @@ router.put('/messages/:id', async (req, res) => {
   res.json(out(m));
 });
 
+router.get('/traffic', async (req, res) => res.json(await trafficReport([7, 30, 90].includes(Number(req.query.days)) ? Number(req.query.days) : 7)));
+
 router.get('/stats', async (req, res) => {
   const IST = 5.5 * 3600 * 1000;
   const day = (d) => new Date(d.getTime() + IST).toISOString().slice(0, 10);
   const today = day(new Date());
   const start = new Date(new Date(`${today}T00:00:00Z`).getTime() - IST - 6 * 86400000);
   const orders = db.collection('orders');
-  const [week, toPack, lowStock, newMessages, subscribers, recent] = await Promise.all([
+  const [week, toPack, lowStock, newMessages, subscribers, recent, visits, online] = await Promise.all([
     orders.find({ createdAt: { $gte: start }, status: { $nin: ['cancelled', 'returned'] } }, { projection: { total: 1, createdAt: 1 } }).toArray(),
     orders.countDocuments({ status: 'placed' }),
     db.collection('products').find({ status: 'live', stock: { $lte: 5 } }).sort({ stock: 1 }).limit(12).toArray(),
     db.collection('messages').countDocuments({ status: 'new' }),
     db.collection('subscribers').countDocuments({ active: true }),
     orders.find().sort({ createdAt: -1 }).limit(6).toArray(),
+    db.collection('traffic').findOne({ _id: `${dayOf(new Date())}|total|` }),
+    onlineNow(),
   ]);
   const salesWeek = Array.from({ length: 7 }, (_, i) => ({ date: day(new Date(start.getTime() + i * 86400000)), total: 0, orders: 0 }));
   for (const o of week) { const d = salesWeek.find((x) => x.date === day(o.createdAt)); if (d) { d.total += o.total; d.orders += 1; } }
-  res.json({ ordersToday: salesWeek[6].orders, salesToday: salesWeek[6].total, salesWeek, toPack, lowStock: lowStock.map(out), newMessages, subscribers, recentOrders: recent.map(out) });
+  res.json({ visitorsToday: visits?.people ?? 0, online, ordersToday: salesWeek[6].orders, salesToday: salesWeek[6].total, salesWeek, toPack, lowStock: lowStock.map(out), newMessages, subscribers, recentOrders: recent.map(out) });
 });
 
 router.use('/admins', requireOwner);

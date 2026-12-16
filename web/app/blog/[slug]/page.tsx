@@ -29,7 +29,7 @@ export default async function Article(props: Props) {
       <Crumbs trail={trail} />
       <article className="w art">
         <div className="bd1">
-          {b.blocks.map((x, i) => <div key={i}>{x.heading && <h2>{x.heading}</h2>}<Paragraphs text={x.text} /></div>)}
+          {b.blocks.map((x, i) => <div key={i}>{x.heading && <h2>{x.heading}</h2>}{x.image && <figure className="bp"><Photo img={x.image} sizes="(max-width:820px) 92vw, 600px" max={1440} /></figure>}<Paragraphs text={x.text} /></div>)}
           {b.tip && <p className="tip">{b.tip}</p>}
           {c && <p style={{ marginTop: 24 }}><Link className="ob" href={`/jewellery/${c.slug}`}>Shop {c.name.toLowerCase()}</Link></p>}
         </div>

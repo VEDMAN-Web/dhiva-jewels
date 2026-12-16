@@ -1,4 +1,5 @@
 import Smooth from '@/components/Smooth';
+import Visit from '@/components/Visit';
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import Link from 'next/link';
@@ -39,10 +40,11 @@ export default async function Layout({ children }: { children: ReactNode }) {
           </div></header>
           <main id="main">{children}</main>
           <Smooth />
+          <Visit />
           <footer className="ft"><div className="w fg">
             <div><Link className="lo foil" href="/" style={{ display: 'inline-block' }}>dhiva</Link><p className="j" lang="en-GB" style={{ marginTop: 8, maxWidth: 340 }}>{s.footerText}</p></div>
             {s.footer.map((f) => <div key={f.title}><h2>{f.title}</h2><ul>{f.links.map((l) => <li key={l.href + l.label}><Link href={l.href} prefetch={false}>{l.label}</Link></li>)}{f.title === s.footer.at(-1)?.title && s.instagram && <li><a href={s.instagram} rel="me noopener">Instagram</a></li>}{f.title === s.footer.at(-1)?.title && s.whatsapp && <li><a href={`https://wa.me/${s.whatsapp}`} rel="noopener">WhatsApp</a></li>}</ul></div>)}
-          </div></footer>
+          </div><div className="w fb"><span>© {new Date().getFullYear()} {s.storeName}. All Rights Reserved.</span><span><Link href="/privacy-policy" prefetch={false}>Privacy policy</Link><Link href="/terms-and-conditions" prefetch={false}>Terms and conditions</Link></span></div></footer>
           <TabBar />
           <BagMessage offer={s.offer} />
         </div>

@@ -35,6 +35,7 @@ export const sectionTypes = [
   { type: 'points', name: 'Points in columns', help: 'Short points side by side, for example how something works.', fields: [title, text, look, { key: 'items', label: 'Points', kind: 'list', required: true, max: 8, fields: [title, { ...text, kind: 'longtext', required: true, max: 400 }] }] },
   { type: 'faq', name: 'Questions and answers', help: 'Opens and closes when tapped.', fields: [title, { key: 'items', label: 'Questions', kind: 'list', required: true, max: 30, fields: [{ key: 'q', label: 'Question', kind: 'text', required: true, max: 160 }, { key: 'a', label: 'Answer', kind: 'longtext', required: true, max: 1200 }] }] },
   { type: 'text', name: 'Plain text', help: 'For policies and long reading.', fields: [{ ...title, required: false }, { key: 'text', label: 'Text', kind: 'longtext', required: true, max: 20000, help: 'Leave an empty line between paragraphs.' }] },
+  { type: 'business', name: 'Business details', help: 'Shows your legal name, address, customer care and grievance officer. Filled in from Settings, Store details.', fields: [] },
   { type: 'callout', name: 'Button strip', help: 'One line with a button.', fields: [title, text, button] },
   { type: 'contact', name: 'Message form', help: 'Messages arrive under Customers.', fields: [title, { ...text, kind: 'longtext' }] },
 ];

@@ -134,7 +134,7 @@ test('live products need a photo with words', async () => {
 
 test('photos: upload, sizes, in-use protection', async () => {
   const form = new FormData();
-  form.append('file', new Blob([await readFile(new URL('../seed/images/hero-curly-updo.jpg', import.meta.url))]), 'My Photo (1).JPG');
+  form.append('file', new Blob([await readFile(new URL('../seed/images/hero-curly-updo-hd.jpg', import.meta.url))]), 'My Photo (1).JPG');
   form.append('alt', 'Curly updo');
   const m = await call('POST', '/admin/media', form);
   assert.equal(m.status, 201);
@@ -142,7 +142,7 @@ test('photos: upload, sizes, in-use protection', async () => {
   assert.equal(pic.headers.get('content-type'), 'image/webp');
   assert.equal((await fetch(`${base}/media/..%2f..%2fpackage.json`)).status, 404);
   assert.equal((await call('DELETE', `/admin/media/${m.body.id}`)).status, 200);
-  const used = await call('DELETE', '/admin/media/hero-curly-updo');
+  const used = await call('DELETE', '/admin/media/hero-curly-updo-hd');
   assert.equal(used.status, 409);
   assert.ok(used.body.usedIn.length);
   const fake = new FormData();
@@ -195,4 +195,21 @@ test('link preview cards follow the product', async () => {
   assert.equal((await call('GET', before)).status, 200, 'an old address still shows a picture');
   assert.equal((await call('GET', '/media/share/product-nope-0123456789.jpg')).status, 404);
   assert.equal((await call('GET', '/media/share/..%2f..%2fetc%2fpasswd')).status, 404);
+});
+
+test('visitors are counted once a day, robots are not', async () => {
+  const visit = (path, from, agent) => fetch(`${base}/visit`, { method: 'POST', headers: { 'content-type': 'application/json', 'user-agent': agent }, body: JSON.stringify({ path, from }) });
+  const phone = 'Mozilla/5.0 (Linux; Android 15) Mobile';
+  await visit('/', 'https://l.instagram.com/x', phone);
+  await visit('/jewellery', '', phone);
+  await visit('/', '', phone);
+  await visit('/', 'https://www.google.co.in/', 'Mozilla/5.0 (Windows NT 10.0)');
+  await visit('/', '', 'Googlebot/2.1');
+  assert.equal((await visit('javascript:1', '', phone)).status, 204);
+  const { body: t } = await call('GET', '/admin/traffic?days=7');
+  assert.deepEqual([t.people, t.views, t.online], [2, 4, 2]);
+  assert.deepEqual(t.sources.map((s) => s.name).sort(), ['Google', 'Instagram']);
+  assert.deepEqual(t.pages.map((p) => [p.name, p.people, p.views]), [['/', 2, 3], ['/jewellery', 1, 1]]);
+  assert.equal((await call('GET', '/admin/traffic', undefined, null)).status, 401);
+  assert.equal((await call('GET', '/admin/stats')).body.visitorsToday, 2);
 });

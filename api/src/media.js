@@ -27,7 +27,7 @@ export async function saveImage(buffer, { name, alt, id }) {
   widths.push(Math.min(width, WIDTHS.at(-1)));
   const sizes = [...new Set(widths)];
   let bytes = 0;
-  for (const w of sizes) bytes += (await sharp(buffer).rotate().resize(w).webp({ quality: 78, effort: 5 }).toFile(fileFor(mediaId, w))).size;
+  for (const w of sizes) bytes += (await sharp(buffer).rotate().resize(w).webp({ quality: 84, effort: 5 }).toFile(fileFor(mediaId, w))).size;
   return { _id: mediaId, alt, name, width, height, bytes, widths: sizes, createdAt: new Date(), updatedAt: new Date() };
 }
 

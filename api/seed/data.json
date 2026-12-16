@@ -14,8 +14,8 @@
    ],
    "tone": "gold",
    "images": [
-    "coin-layers-1",
-    "coin-layers-2"
+    "coin-layers-1-hd",
+    "coin-layers-2-hd"
    ],
    "stock": 25,
    "isNew": true,
@@ -55,8 +55,8 @@
    ],
    "tone": "gold",
    "images": [
-    "twist-bangle-1",
-    "twist-bangle-2"
+    "twist-bangle-1-hd",
+    "twist-bangle-2-hd"
    ],
    "stock": 25,
    "isNew": true,
@@ -115,8 +115,8 @@
    ],
    "tone": "gold",
    "images": [
-    "five-coin-necklace-1",
-    "five-coin-necklace-2"
+    "five-coin-necklace-1-hd",
+    "five-coin-necklace-2-hd"
    ],
    "stock": 25,
    "isNew": true,
@@ -135,8 +135,8 @@
    ],
    "tone": "gold",
    "images": [
-    "pearl-drop-hoops-1",
-    "pearl-drop-hoops-2"
+    "pearl-drop-hoops-1-hd",
+    "pearl-drop-hoops-2-hd"
    ],
    "stock": 25,
    "isNew": true,
@@ -177,8 +177,8 @@
    ],
    "tone": "gold",
    "images": [
-    "beaded-bangle-1",
-    "beaded-bangle-2"
+    "beaded-bangle-1-hd",
+    "beaded-bangle-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -198,8 +198,8 @@
    ],
    "tone": "silver",
    "images": [
-    "little-hearts-1",
-    "little-hearts-2"
+    "little-hearts-1-hd",
+    "little-hearts-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -218,8 +218,8 @@
    ],
    "tone": "gold",
    "images": [
-    "paper-link-chain-1",
-    "paper-link-chain-2"
+    "paper-link-chain-1-hd",
+    "paper-link-chain-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -238,8 +238,8 @@
    ],
    "tone": "gold",
    "images": [
-    "slim-huggies-1",
-    "slim-huggies-2"
+    "slim-huggies-1-hd",
+    "slim-huggies-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -281,8 +281,8 @@
    ],
    "tone": "gold",
    "images": [
-    "pearl-studs-1",
-    "pearl-studs-2"
+    "pearl-studs-1-hd",
+    "pearl-studs-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -322,8 +322,8 @@
    ],
    "tone": "gold",
    "images": [
-    "moon-layers-1",
-    "moon-layers-2"
+    "moon-layers-1-hd",
+    "moon-layers-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -363,8 +363,8 @@
    ],
    "tone": "gold",
    "images": [
-    "patterned-bangle-1",
-    "patterned-bangle-2"
+    "patterned-bangle-1-hd",
+    "patterned-bangle-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -384,8 +384,8 @@
    ],
    "tone": "silver",
    "images": [
-    "tennis-bracelet-1",
-    "tennis-bracelet-2"
+    "tennis-bracelet-1-hd",
+    "tennis-bracelet-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -422,8 +422,8 @@
    "collections": [],
    "tone": "gold",
    "images": [
-    "four-ring-stack-1",
-    "four-ring-stack-2"
+    "four-ring-stack-1-hd",
+    "four-ring-stack-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -442,8 +442,8 @@
    ],
    "tone": "gold",
    "images": [
-    "link-bracelet-1",
-    "link-bracelet-2"
+    "link-bracelet-1-hd",
+    "link-bracelet-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -463,8 +463,8 @@
    ],
    "tone": "gold",
    "images": [
-    "heart-charm-1",
-    "heart-charm-2"
+    "heart-charm-1-hd",
+    "heart-charm-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -504,8 +504,8 @@
    ],
    "tone": "gold",
    "images": [
-    "three-band-set-1",
-    "three-band-set-2"
+    "three-band-set-1-hd",
+    "three-band-set-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -524,8 +524,8 @@
    ],
    "tone": "gold",
    "images": [
-    "sparkle-bracelet-1",
-    "sparkle-bracelet-2"
+    "sparkle-bracelet-1-hd",
+    "sparkle-bracelet-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -545,8 +545,8 @@
    ],
    "tone": "gold",
    "images": [
-    "petal-pearls-1",
-    "petal-pearls-2"
+    "petal-pearls-1-hd",
+    "petal-pearls-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -563,8 +563,8 @@
    "collections": [],
    "tone": "gold",
    "images": [
-    "marble-bar-layers-1",
-    "marble-bar-layers-2"
+    "marble-bar-layers-1-hd",
+    "marble-bar-layers-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -603,8 +603,8 @@
    ],
    "tone": "gold",
    "images": [
-    "bar-bracelet-1",
-    "bar-bracelet-2"
+    "bar-bracelet-1-hd",
+    "bar-bracelet-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -684,8 +684,8 @@
    ],
    "tone": "silver",
    "images": [
-    "double-tennis-1",
-    "double-tennis-2"
+    "double-tennis-1-hd",
+    "double-tennis-2-hd"
    ],
    "stock": 25,
    "isNew": false,
@@ -698,7 +698,7 @@
    "topic": "Styling",
    "title": "Layer necklaces without the knots",
    "hook": "Teen chain, zero tangle.",
-   "image": "blog-layered",
+   "image": "blog-layered-hd",
    "pos": "50% 18%",
    "products": [
     "moon-layers",
@@ -711,19 +711,23 @@
    "blocks": [
     {
      "heading": "Start with the shortest",
-     "text": "Put on the chain that sits closest to your neck first. Add a longer one below it, and keep a gap of about two fingers between them. When every chain has its own space, each one shows and they stop climbing over each other."
+     "text": "Put on the chain that sits closest to your neck first. Add a longer one below it, and keep a gap of about two fingers between them. When every chain has its own space, each one shows and they stop climbing over each other.",
+     "image": "moon-layers-2-hd"
     },
     {
      "heading": "Mix the thickness",
-     "text": "Two thin chains of the same kind twist together by lunch. Pair a fine one with a chunky link, or add a small charm to the longest chain. The extra weight keeps it hanging straight all day."
+     "text": "Two thin chains of the same kind twist together by lunch. Pair a fine one with a chunky link, or add a small charm to the longest chain. The extra weight keeps it hanging straight all day.",
+     "image": "paper-link-chain-2-hd"
     },
     {
      "heading": "Match the neckline",
-     "text": "A deep neck can take three layers. A round neck looks best with two that fall over the fabric. With a collared shirt, keep one short chain inside and leave the top button open."
+     "text": "A deep neck can take three layers. A round neck looks best with two that fall over the fabric. With a collared shirt, keep one short chain inside and leave the top button open.",
+     "image": "five-coin-necklace-2-hd"
     },
     {
      "heading": "Take them off in order",
-     "text": "Open the longest one first and lay each chain flat. Close the clasp before you put it away, because an open clasp is what starts most knots."
+     "text": "Open the longest one first and lay each chain flat. Close the clasp before you put it away, because an open clasp is what starts most knots.",
+     "image": "coin-layers-2-hd"
     }
    ],
    "tip": "In a hurry? Pick a necklace that comes already layered and skip the maths.",
@@ -737,7 +741,7 @@
    "topic": "Styling",
    "title": "Office mein kitni jewellery?",
    "hook": "One bold piece. Baaki sab chup.",
-   "image": "office-look",
+   "image": "office-look-hd",
    "pos": "60% 18%",
    "products": [
     "slim-huggies",
@@ -750,19 +754,23 @@
    "blocks": [
     {
      "heading": "Choose one hero",
-     "text": "Pick the piece you want people to notice and keep the rest small. If the earrings are big, leave the neck bare. If you love the necklace, wear tiny studs."
+     "text": "Pick the piece you want people to notice and keep the rest small. If the earrings are big, leave the neck bare. If you love the necklace, wear tiny studs.",
+     "image": "slim-huggies-2-hd"
     },
     {
      "heading": "Think about the noise",
-     "text": "Bangles that clink on a laptop will annoy the whole row by noon. A single cuff or a slim bracelet gives the same shine and lets everyone work in peace."
+     "text": "Bangles that clink on a laptop will annoy the whole row by noon. A single cuff or a slim bracelet gives the same shine and lets everyone work in peace.",
+     "image": "bar-bracelet-2-hd"
     },
     {
      "heading": "Keep a desk pair",
-     "text": "Leave a pair of hoops in your drawer. When a dinner plan turns up at six, swap your studs for them and you look like you planned it all week."
+     "text": "Leave a pair of hoops in your drawer. When a dinner plan turns up at six, swap your studs for them and you look like you planned it all week.",
+     "image": "pearl-studs-2-hd"
     },
     {
      "heading": "Match the metal",
-     "text": "Look at your watch and your bag buckle. Wear the same tone in your jewellery and even a plain shirt looks put together."
+     "text": "Look at your watch and your bag buckle. Wear the same tone in your jewellery and even a plain shirt looks put together.",
+     "image": "four-ring-stack-2-hd"
     }
    ],
    "tip": "Video call? Earrings do all the work, because that is all the camera sees.",
@@ -776,7 +784,7 @@
    "topic": "Styling",
    "title": "Pick earrings by your neckline",
    "hook": "Kurta ka gala dekho, phir jhumka.",
-   "image": "hero-low-light",
+   "image": "hero-low-light-hd",
    "pos": "50% 25%",
    "products": [
     "egg-drop-earrings",
@@ -789,19 +797,23 @@
    "blocks": [
     {
      "heading": "High neck or collar",
-     "text": "The neck is already busy, so let your ears take over. Long drops and wide hoops look lovely here, and you can leave the necklace at home."
+     "text": "The neck is already busy, so let your ears take over. Long drops and wide hoops look lovely here, and you can leave the necklace at home.",
+     "image": "hero-flower-earring-hd"
     },
     {
      "heading": "Deep or V neck",
-     "text": "You have room for a pendant, so keep the earrings medium. Small hoops or a pearl drop will frame your face without fighting the necklace."
+     "text": "You have room for a pendant, so keep the earrings medium. Small hoops or a pearl drop will frame your face without fighting the necklace.",
+     "image": "pearl-drop-hoops-2-hd"
     },
     {
      "heading": "Boat neck and off shoulder",
-     "text": "This is the one for drama. Tie your hair up, wear the biggest earrings you own and leave your neck bare."
+     "text": "This is the one for drama. Tie your hair up, wear the biggest earrings you own and leave your neck bare.",
+     "image": "hero-off-shoulder-hd"
     },
     {
      "heading": "Heavy dupatta",
-     "text": "Choose studs or close hoops. Anything long will catch on the fabric and you will spend the evening untangling it."
+     "text": "Choose studs or close hoops. Anything long will catch on the fabric and you will spend the evening untangling it.",
+     "image": "wedding-guest-look-hd"
     }
    ],
    "tip": "Not sure? Medium hoops go with every neckline on this list.",
@@ -815,7 +827,7 @@
    "topic": "Care",
    "title": "Make the shine last longer",
    "hook": "Paani, pasina, perfume. Teeno se door.",
-   "image": "twist-bangle-2",
+   "image": "twist-bangle-2-hd",
    "pos": "50% 60%",
    "products": [
     "twist-bangle",
@@ -828,19 +840,23 @@
    "blocks": [
     {
      "heading": "Jewellery goes on last",
-     "text": "Finish your cream, perfume and hairspray first and let them dry. These leave a film on the surface, and that film is what makes a piece look dull."
+     "text": "Finish your cream, perfume and hairspray first and let them dry. These leave a film on the surface, and that film is what makes a piece look dull.",
+     "image": "heart-charm-2-hd"
     },
     {
      "heading": "Keep it away from water",
-     "text": "Take your pieces off before a bath, a swim or the gym. If they do get wet, dab them dry with a soft cloth and leave them out for a while before you put them away."
+     "text": "Take your pieces off before a bath, a swim or the gym. If they do get wet, dab them dry with a soft cloth and leave them out for a while before you put them away.",
+     "image": "beaded-bangle-2-hd"
     },
     {
      "heading": "Wipe after you wear",
-     "text": "Ten seconds with a dry cotton cloth is enough. Skip toothpaste, soap and lemon, however much your neighbour swears by them."
+     "text": "Ten seconds with a dry cotton cloth is enough. Skip toothpaste, soap and lemon, however much your neighbour swears by them.",
+     "image": "patterned-bangle-2-hd"
     },
     {
      "heading": "Give each piece its own place",
-     "text": "Store every piece in its own box or a small zip bag. Less air means slower dulling, and chains that live alone never tangle."
+     "text": "Store every piece in its own box or a small zip bag. Less air means slower dulling, and chains that live alone never tangle.",
+     "image": "three-band-set-2-hd"
     }
    ],
    "tip": "A small packet of silica gel in the box helps in the monsoon.",
@@ -854,7 +870,7 @@
    "topic": "Styling",
    "title": "One chain, three outfits",
    "hook": "Ek chain, poora hafta.",
-   "image": "paper-link-chain-2",
+   "image": "paper-link-chain-2-hd",
    "pos": "55% 45%",
    "products": [
     "paper-link-chain",
@@ -867,15 +883,18 @@
    "blocks": [
     {
      "heading": "Monday, white shirt",
-     "text": "Wear the chain over a buttoned-up white shirt, just under the collar. It turns the plainest thing in your cupboard into an outfit."
+     "text": "Wear the chain over a buttoned-up white shirt, just under the collar. It turns the plainest thing in your cupboard into an outfit.",
+     "image": "college-look-hd"
     },
     {
      "heading": "Wednesday, cotton kurta",
-     "text": "Let it sit against the skin inside the neckline and add small studs. The links look modern next to block prints, and the mix feels like you."
+     "text": "Let it sit against the skin inside the neckline and add small studs. The links look modern next to block prints, and the mix feels like you.",
+     "image": "story-portrait-hd"
     },
     {
      "heading": "Saturday, black dress",
-     "text": "Add a finer chain above it and tie your hair back. Two layers and a red lip are enough for dinner."
+     "text": "Add a finer chain above it and tie your hair back. Two layers and a red lip are enough for dinner.",
+     "image": "date-night-look-hd"
     }
    ],
    "tip": "Take a photo each time. You will have a full week of looks saved on your phone.",
@@ -889,7 +908,7 @@
    "topic": "Gifting",
    "title": "Gift for her, no clue what she likes?",
    "hook": "Panic mat karo. Yeh padho.",
-   "image": "heart-charm-2",
+   "image": "heart-charm-2-hd",
    "pos": "42% 50%",
    "products": [
     "heart-charm",
@@ -902,19 +921,23 @@
    "blocks": [
     {
      "heading": "Look at her photos",
-     "text": "Open the last ten pictures she posted. If she wears gold tones, buy gold. If her ears are always bare, skip earrings and choose a chain."
+     "text": "Open the last ten pictures she posted. If she wears gold tones, buy gold. If her ears are always bare, skip earrings and choose a chain.",
+     "image": "silver-look-hd"
     },
     {
      "heading": "Avoid sizes",
-     "text": "Rings need a size and guessing is risky. Necklaces, studs and open cuffs fit almost everyone, so start there."
+     "text": "Rings need a size and guessing is risky. Necklaces, studs and open cuffs fit almost everyone, so start there.",
+     "image": "little-hearts-2-hd"
     },
     {
      "heading": "Small beats loud",
-     "text": "A fine heart or a single pearl is easy to wear the next day. A piece she wears every week is a better gift than one that waits for a wedding."
+     "text": "A fine heart or a single pearl is easy to wear the next day. A piece she wears every week is a better gift than one that waits for a wedding.",
+     "image": "pearl-studs-1-hd"
     },
     {
      "heading": "Write the note",
-     "text": "Two honest lines in your own words will be kept longer than the box. Add it at checkout and we will place it inside."
+     "text": "Two honest lines in your own words will be kept longer than the box. Add it at checkout and we will place it inside.",
+     "image": "heart-charm-1-hd"
     }
    ],
    "tip": "Still stuck? Pick any 3 for ₹999 and let her choose her favourite.",
@@ -925,88 +948,88 @@
   }
  ],
  "alts": {
-  "coin-layers-1": "Coin layers in gold colour, close view",
-  "coin-layers-2": "Coin layers in gold colour, full view",
+  "coin-layers-1-hd": "Coin layers in gold colour, close view",
+  "coin-layers-2-hd": "Coin layers in gold colour, full view",
   "dew-drop-studs-1": "Dew drop studs in gold colour, close view",
   "dew-drop-studs-2": "Dew drop studs in gold colour, full view",
-  "twist-bangle-1": "Twist bangle in gold colour, close view",
-  "twist-bangle-2": "Twist bangle in gold colour, full view",
+  "twist-bangle-1-hd": "Twist bangle in gold colour, close view",
+  "twist-bangle-2-hd": "Twist bangle in gold colour, full view",
   "pearl-charm-hoops-1": "Pearl charm hoops in gold colour, close view",
   "pearl-charm-hoops-2": "Pearl charm hoops in gold colour, full view",
   "leaf-cuff-1": "Leaf cuff in gold colour, close view",
   "leaf-cuff-2": "Leaf cuff in gold colour, full view",
-  "five-coin-necklace-1": "Five coin necklace in gold colour, close view",
-  "five-coin-necklace-2": "Five coin necklace in gold colour, full view",
-  "pearl-drop-hoops-1": "Pearl drop hoops in gold colour, close view",
-  "pearl-drop-hoops-2": "Pearl drop hoops in gold colour, full view",
+  "five-coin-necklace-1-hd": "Five coin necklace in gold colour, close view",
+  "five-coin-necklace-2-hd": "Five coin necklace in gold colour, full view",
+  "pearl-drop-hoops-1-hd": "Pearl drop hoops in gold colour, close view",
+  "pearl-drop-hoops-2-hd": "Pearl drop hoops in gold colour, full view",
   "sparkle-heart-ring-1": "Sparkle heart ring in gold colour, close view",
   "sparkle-heart-ring-2": "Sparkle heart ring in gold colour, full view",
-  "beaded-bangle-1": "Beaded bangle in gold colour, close view",
-  "beaded-bangle-2": "Beaded bangle in gold colour, full view",
-  "little-hearts-1": "Little hearts in silver colour, close view",
-  "little-hearts-2": "Little hearts in silver colour, full view",
-  "paper-link-chain-1": "Paper link chain in gold colour, close view",
-  "paper-link-chain-2": "Paper link chain in gold colour, full view",
-  "slim-huggies-1": "Slim huggies in gold colour, close view",
-  "slim-huggies-2": "Slim huggies in gold colour, full view",
+  "beaded-bangle-1-hd": "Beaded bangle in gold colour, close view",
+  "beaded-bangle-2-hd": "Beaded bangle in gold colour, full view",
+  "little-hearts-1-hd": "Little hearts in silver colour, close view",
+  "little-hearts-2-hd": "Little hearts in silver colour, full view",
+  "paper-link-chain-1-hd": "Paper link chain in gold colour, close view",
+  "paper-link-chain-2-hd": "Paper link chain in gold colour, full view",
+  "slim-huggies-1-hd": "Slim huggies in gold colour, close view",
+  "slim-huggies-2-hd": "Slim huggies in gold colour, full view",
   "knot-bangle-1": "Knot bangle in gold colour, close view",
   "knot-bangle-2": "Knot bangle in gold colour, full view",
-  "pearl-studs-1": "Pearl studs in gold colour, close view",
-  "pearl-studs-2": "Pearl studs in gold colour, full view",
+  "pearl-studs-1-hd": "Pearl studs in gold colour, close view",
+  "pearl-studs-2-hd": "Pearl studs in gold colour, full view",
   "filigree-heart-1": "Filigree heart in gold colour, close view",
   "filigree-heart-2": "Filigree heart in gold colour, full view",
-  "moon-layers-1": "Moon layers in gold colour, close view",
-  "moon-layers-2": "Moon layers in gold colour, full view",
+  "moon-layers-1-hd": "Moon layers in gold colour, close view",
+  "moon-layers-2-hd": "Moon layers in gold colour, full view",
   "twin-stone-ring-1": "Twin stone ring in gold colour, close view",
   "twin-stone-ring-2": "Twin stone ring in gold colour, full view",
-  "patterned-bangle-1": "Patterned bangle in gold colour, close view",
-  "patterned-bangle-2": "Patterned bangle in gold colour, full view",
-  "tennis-bracelet-1": "Tennis bracelet in silver colour, close view",
-  "tennis-bracelet-2": "Tennis bracelet in silver colour, full view",
+  "patterned-bangle-1-hd": "Patterned bangle in gold colour, close view",
+  "patterned-bangle-2-hd": "Patterned bangle in gold colour, full view",
+  "tennis-bracelet-1-hd": "Tennis bracelet in silver colour, close view",
+  "tennis-bracelet-2-hd": "Tennis bracelet in silver colour, full view",
   "egg-drop-earrings-1": "Egg drop earrings in gold colour, close view",
   "egg-drop-earrings-2": "Egg drop earrings in gold colour, full view",
-  "four-ring-stack-1": "Four ring stack in gold colour, close view",
-  "four-ring-stack-2": "Four ring stack in gold colour, full view",
-  "link-bracelet-1": "Link bracelet in gold colour, close view",
-  "link-bracelet-2": "Link bracelet in gold colour, full view",
-  "heart-charm-1": "Heart charm in gold colour, close view",
-  "heart-charm-2": "Heart charm in gold colour, full view",
+  "four-ring-stack-1-hd": "Four ring stack in gold colour, close view",
+  "four-ring-stack-2-hd": "Four ring stack in gold colour, full view",
+  "link-bracelet-1-hd": "Link bracelet in gold colour, close view",
+  "link-bracelet-2-hd": "Link bracelet in gold colour, full view",
+  "heart-charm-1-hd": "Heart charm in gold colour, close view",
+  "heart-charm-2-hd": "Heart charm in gold colour, full view",
   "single-pearl-1": "Single pearl in silver colour, close view",
   "single-pearl-2": "Single pearl in silver colour, full view",
-  "three-band-set-1": "Three band set in gold colour, close view",
-  "three-band-set-2": "Three band set in gold colour, full view",
-  "sparkle-bracelet-1": "Sparkle bracelet in gold colour, close view",
-  "sparkle-bracelet-2": "Sparkle bracelet in gold colour, full view",
-  "petal-pearls-1": "Petal pearls in gold colour, close view",
-  "petal-pearls-2": "Petal pearls in gold colour, full view",
-  "marble-bar-layers-1": "Marble bar layers in gold colour, close view",
-  "marble-bar-layers-2": "Marble bar layers in gold colour, full view",
+  "three-band-set-1-hd": "Three band set in gold colour, close view",
+  "three-band-set-2-hd": "Three band set in gold colour, full view",
+  "sparkle-bracelet-1-hd": "Sparkle bracelet in gold colour, close view",
+  "sparkle-bracelet-2-hd": "Sparkle bracelet in gold colour, full view",
+  "petal-pearls-1-hd": "Petal pearls in gold colour, close view",
+  "petal-pearls-2-hd": "Petal pearls in gold colour, full view",
+  "marble-bar-layers-1-hd": "Marble bar layers in gold colour, close view",
+  "marble-bar-layers-2-hd": "Marble bar layers in gold colour, full view",
   "curb-chain-ring-1": "Curb chain ring in gold colour, close view",
   "curb-chain-ring-2": "Curb chain ring in gold colour, full view",
-  "bar-bracelet-1": "Bar bracelet in gold colour, close view",
-  "bar-bracelet-2": "Bar bracelet in gold colour, full view",
+  "bar-bracelet-1-hd": "Bar bracelet in gold colour, close view",
+  "bar-bracelet-2-hd": "Bar bracelet in gold colour, full view",
   "tiny-disc-necklace-1": "Tiny disc necklace in silver colour, close view",
   "tiny-disc-necklace-2": "Tiny disc necklace in silver colour, full view",
   "pink-stone-ring-1": "Pink stone ring in silver colour, close view",
   "pink-stone-ring-2": "Pink stone ring in silver colour, full view",
   "wide-band-set-1": "Wide band set in gold colour, close view",
   "wide-band-set-2": "Wide band set in gold colour, full view",
-  "double-tennis-1": "Double tennis in silver colour, close view",
-  "double-tennis-2": "Double tennis in silver colour, full view",
-  "hero-curly-updo": "Model with a curly updo, a gold colour choker and long earrings",
-  "hero-off-shoulder": "Model in an off-shoulder black dress with long statement earrings",
-  "hero-low-light": "Model in warm low light with round gold colour earrings",
-  "hero-wine-lehenga": "Model in a wine lehenga with a choker and maang tikka",
-  "hero-flower-earring": "Model with dramatic eye make-up and a flower earring",
-  "hero-sunglasses": "Curly haired model in sunglasses and pearl earrings in golden light",
-  "office-look": "Model in a black dress with gold colour bracelets",
-  "college-look": "Model in a white shirt holding a hat beside a large earring",
-  "date-night-look": "Model in a halter dress with long earrings",
-  "wedding-guest-look": "Model in a sari with a layered choker",
-  "silver-look": "Model with long curls in a silver embroidered blouse",
-  "story-portrait": "Model with long waves and small gold colour hoops",
-  "story-sari": "Model in a sea green sari with temple jewellery",
-  "blog-layered": "Model in red with layered gold colour jewellery"
+  "double-tennis-1-hd": "Double tennis in silver colour, close view",
+  "double-tennis-2-hd": "Double tennis in silver colour, full view",
+  "hero-curly-updo-hd": "Model with a curly updo, a gold colour choker and long earrings",
+  "hero-off-shoulder-hd": "Model in an off-shoulder black dress with long statement earrings",
+  "hero-low-light-hd": "Model in warm low light with round gold colour earrings",
+  "hero-wine-lehenga-hd": "Model in a wine lehenga with a choker and maang tikka",
+  "hero-flower-earring-hd": "Model with dramatic eye make-up and a flower earring",
+  "hero-sunglasses-hd": "Curly haired model in sunglasses and pearl earrings in golden light",
+  "office-look-hd": "Model in a black dress with gold colour bracelets",
+  "college-look-hd": "Model in a white shirt holding a hat beside a large earring",
+  "date-night-look-hd": "Model in a halter dress with long earrings",
+  "wedding-guest-look-hd": "Model in a sari with a layered choker",
+  "silver-look-hd": "Model with long curls in a silver embroidered blouse",
+  "story-portrait-hd": "Model with long waves and small gold colour hoops",
+  "story-sari-hd": "Model in a sea green sari with temple jewellery",
+  "blog-layered-hd": "Model in red with layered gold colour jewellery"
  },
  "slug": {
   "medal": "coin-layers",

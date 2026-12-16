@@ -96,7 +96,12 @@ const Points = ({ p }: { p: P }) => {
   return dark ? <section className="dr cv" style={{ marginTop: 72 }}><div className="w">{body}</div></section> : <section className="w sec cv" style={{ paddingBottom: 76 }}>{body}</section>;
 };
 const Faq = ({ p }: { p: P }) => <section className="w" style={{ paddingTop: 44, paddingBottom: 30, maxWidth: 860 }}><h2 style={{ marginBottom: 18 }}>{p.title}</h2>{p.items.map((x: P, i: number) => <details key={i} open={i === 0}><summary>{x.q}<Icon name="down" /></summary><Paragraphs text={x.a} /></details>)}</section>;
-const Words = ({ p }: { p: P }) => <section className="w prose" style={{ paddingTop: 48, paddingBottom: 48, maxWidth: 820 }}>{p.title && <h2 style={{ marginTop: 0 }}>{p.title}</h2>}<Paragraphs text={p.text} /></section>;
+const Words = ({ p }: { p: P }) => <section className="w prose" style={{ paddingTop: 44, paddingBottom: 44, maxWidth: 820 }}>{p.title && <h2 style={{ marginTop: 0 }}>{p.title}</h2>}<Paragraphs text={p.text} /></section>;
+const Business = async () => {
+  const { storeName, address, email, whatsapp, business: b } = await getSettings();
+  const rows = [['Store', storeName], ['Legal name', b?.name], ['Address', address], ['Customer care', [email, whatsapp && `WhatsApp +${whatsapp}`].filter(Boolean).join(', ')], ['Grievance officer', b?.officer && [b.officer, b.officerRole, b.officerEmail, b.officerPhone].filter(Boolean).join(', ')]].filter(([, v]) => v);
+  return <section className="w prose" style={{ paddingBottom: 72, maxWidth: 820 }}><h2 style={{ marginTop: 0 }}>How to reach us</h2>{rows.length > 1 && <table className="spec"><tbody>{rows.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody></table>}<p style={{ marginTop: 14 }}>Send us a message from the <Link href="/help" style={{ textDecoration: 'underline' }}>Help page</Link> and we will get back to you.</p></section>;
+};
 const Callout = ({ p }: { p: P }) => <section className="w cv" style={{ paddingTop: 72, paddingBottom: 72 }}><div className="em" style={{ padding: 0 }}><h2>{p.title}</h2>{p.text && <p>{p.text}</p>}<Go to={p.button} className="bk" /></div></section>;
 const Contact = ({ p }: { p: P }) => <section className="w" style={{ paddingTop: 30, paddingBottom: 76, maxWidth: 560 }}><div className="pn"><h2>{p.title}</h2>{p.text && <p className="j" lang="en-GB">{p.text}</p>}<ContactForm /></div></section>;
 
@@ -118,6 +123,7 @@ export function Sections({ list }: { list: Section[] }) {
       case 'points': return <Points key={id} p={p} />;
       case 'faq': return <Faq key={id} p={p} />;
       case 'text': return <Words key={id} p={p} />;
+      case 'business': return <Business key={id} />;
       case 'callout': return <Callout key={id} p={p} />;
       case 'contact': return <Contact key={id} p={p} />;
       default: return null;

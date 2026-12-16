@@ -2,7 +2,8 @@ import { Router } from 'express';
 import { rateLimit } from 'express-rate-limit';
 import { db, out } from './db.js';
 import { HttpError, notFound, parse } from './http.js';
-import { Items, Message, NewOrder, Subscribe, Track } from './shapes.js';
+import { Items, Message, NewOrder, Subscribe, Track, Visit } from './shapes.js';
+import { countVisit } from './traffic.js';
 import { totals } from './offer.js';
 import { refreshStore } from './store.js';
 import { shareUrl } from './share.js';
@@ -146,6 +147,13 @@ router.post('/orders/track', strict(30), async (req, res) => {
   if (!o) throw new HttpError(404, 'We could not find this order. Check the order number and the phone number you ordered with.');
   const { adminNote, history, ...rest } = out(o);
   res.json({ ...rest, history: history.map(({ status, at }) => ({ status, at })) });
+});
+
+// Sent once for every page a visitor opens. Never an error for the visitor.
+router.post('/visit', strict(300), async (req, res) => {
+  const v = Visit.safeParse(req.body);
+  if (v.success) await countVisit(v.data, req.ip, req.get('user-agent'));
+  res.status(204).end();
 });
 
 router.post('/subscribe', strict(10), async (req, res) => {

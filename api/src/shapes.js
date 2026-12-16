@@ -35,7 +35,7 @@ export const Collection = z.object({
 
 export const Post = z.object({
   slug, title: req(110), hook: str(80).default(''), topic: z.enum(['Styling', 'Care', 'Gifting']).default('Styling'), image: Img.nullish(),
-  blocks: z.array(z.object({ heading: str(120).default(''), text: req(5000) })).max(40).default([]), tip: str(300).default(''),
+  blocks: z.array(z.object({ heading: str(120).default(''), text: req(5000), image: Img.nullish() })).max(40).default([]), tip: str(300).default(''),
   products: z.array(slug).max(12).default([]), collection: z.union([slug, z.literal('')]).default(''), status, publishedAt: z.coerce.date().nullish(), order, seo: Seo,
 }).superRefine((p, ctx) => {
   if (p.status !== 'live') return;
@@ -55,6 +55,7 @@ export const Settings = z.object({
   footer: z.array(z.object({ title: req(30), links })).max(5).default([]), footerText: str(300).default(''),
   offer: z.object({ on: z.boolean(), count: z.number().int().min(2).max(10), price: z.number().int().min(1), label: req(40) }),
   delivery: z.object({ fee: z.number().int().min(0), freeAbove: z.number().int().min(0), minDays: z.number().int().min(0).max(60), maxDays: z.number().int().min(0).max(60) }).refine((d) => d.maxDays >= d.minDays, { path: ['maxDays'], message: 'Must not be less than the first number' }),
+  business: z.object({ name: str(120).default(''), officer: str(80).default(''), officerRole: str(80).default(''), officerEmail: z.union([z.email('Enter a valid email'), z.literal('')]).default(''), officerPhone: str(20).default('') }).default({ name: '', officer: '', officerRole: '', officerEmail: '', officerPhone: '' }),
   returnsDays: z.number().int().min(0).max(90), cod: z.boolean(), giftBox: z.boolean(), motion: z.boolean(), indexable: z.boolean(), seo: Seo,
 });
 
@@ -67,6 +68,7 @@ export const NewOrder = z.object({
 export const Track = z.object({ number: z.string().trim().toUpperCase().max(20), phone });
 export const Subscribe = z.object({ phone, source: str(40).default('site') });
 export const Message = z.object({ orderNumber: str(20).default(''), text: req(2000), phone });
+export const Visit = z.object({ path: z.string().max(200).regex(/^\/[a-z0-9\-/_.]*$/i), from: z.string().max(300).default('') });
 export const OrderUpdate = z.object({
   status: z.enum(['placed', 'packed', 'shipped', 'delivered', 'cancelled', 'returned']), tracking: z.object({ courier: str(60).default(''), url: z.union([z.url('Paste the full link'), z.literal('')]).default('') }),
   adminNote: str(2000), paid: z.boolean(),

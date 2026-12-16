@@ -58,7 +58,7 @@ export default function CheckoutForm({ offerLabel, cod, returnsDays }: { offerLa
           <div className="ln t"><span>You pay</span><span>{rupees(q.total)}</span></div>
           {fail && <p className="note" role="alert" style={{ marginTop: 14 }}>{fail.error}</p>}
           <button className="bt full" style={{ marginTop: 18 }} disabled={busy || !cod}>{busy ? 'Placing your order' : `Place order for ${rupees(q.total)}`}</button>
-          <p className="j" lang="en-GB" style={{ fontSize: 14.5, color: 'var(--soft)', marginTop: 16 }}>We use your phone number only for updates about this order.{returnsDays > 0 && ` You can return any piece within ${returnsDays} days.`}</p></>}
+          <p className="j" lang="en-GB" style={{ fontSize: 14.5, color: 'var(--soft)', marginTop: 16 }}>By placing the order you agree to our <Link href="/terms-and-conditions" style={{ textDecoration: 'underline' }}>terms</Link> and <Link href="/privacy-policy" style={{ textDecoration: 'underline' }}>privacy policy</Link>.{returnsDays > 0 && ` You can return any piece within ${returnsDays} days.`}</p></>}
       </aside>
     </form>
   );

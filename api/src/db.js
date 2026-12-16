@@ -23,6 +23,9 @@ export async function connect() {
     db.collection('subscribers').createIndex({ phone: 1 }, unique),
     db.collection('admins').createIndex({ email: 1 }, unique),
     db.collection('sessions').createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),
+    db.collection('visitors').createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),
+    db.collection('visitors').createIndex({ at: 1 }),
+    db.collection('traffic').createIndex({ day: 1 }),
   ]);
 }
 
