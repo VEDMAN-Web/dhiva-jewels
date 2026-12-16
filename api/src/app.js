@@ -3,6 +3,7 @@ import { config } from './config.js';
 import { db } from './db.js';
 import { errorHandler } from './http.js';
 import { serveImage } from './media.js';
+import { serveShare } from './share.js';
 import { router as publicRoutes } from './public.js';
 import { router as adminRoutes } from './admin.js';
 
@@ -18,6 +19,7 @@ app.use((req, res, next) => {
 });
 app.use(express.json({ limit: '1mb' }));
 app.get('/health', async (req, res) => { await db.command({ ping: 1 }); res.json({ ok: true }); });
+app.get('/media/share/:file', serveShare);
 app.get('/media/:file', serveImage);
 app.use('/admin', adminRoutes);
 app.use(publicRoutes);

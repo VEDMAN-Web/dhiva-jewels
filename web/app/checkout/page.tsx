@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
+import { plainMeta } from '@/lib/seo';
 import { Band } from '@/components/sections';
 import { getSettings } from '@/lib/api';
 import CheckoutForm from './CheckoutForm';
 
-export const metadata: Metadata = { title: 'Checkout | Dhiva', robots: { index: false } };
+export const generateMetadata = async (): Promise<Metadata> => plainMeta('/checkout', 'Checkout', 'Tell us where to send your jewellery and place your order.', await getSettings());
 export const dynamic = 'force-dynamic';
 
 export default async function Checkout() {

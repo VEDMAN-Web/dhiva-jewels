@@ -18,8 +18,7 @@ async function load({ params }: Props) {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { c, products } = await load(props);
   const settings = await getSettings();
-  const from = products.length ? ` from ₹${Math.min(...products.map((p) => p.price))}` : '';
-  return meta({ path: `/jewellery/${c.slug}`, title: `${c.h1}${from} | ${settings.storeName}`, description: c.intro, image: c.image ?? products[0]?.images[0], seo: { ...c.seo, noindex: c.seo.noindex || !products.length }, settings });
+  return meta({ path: `/jewellery/${c.slug}`, title: `${c.h1} | ${settings.storeName}`, description: c.intro, share: c.share, seo: { ...c.seo, noindex: c.seo.noindex || !products.length }, settings });
 }
 
 export default async function CollectionPage(props: Props) {

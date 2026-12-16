@@ -5,6 +5,7 @@ import { HttpError, notFound, parse } from './http.js';
 import { Items, Message, NewOrder, Subscribe, Track } from './shapes.js';
 import { totals } from './offer.js';
 import { refreshStore } from './store.js';
+import { shareUrl } from './share.js';
 
 export const router = Router();
 const live = { status: 'live' };
@@ -20,7 +21,13 @@ const inCollection = (c) => {
   return { ...live, $or: any };
 };
 
-router.get('/settings', async (req, res) => res.json(await getSettings()));
+const withShare = async (kind, d) => ({ ...out(d), share: shareUrl(kind, d, await getSettings()) });
+
+router.get('/settings', async (req, res) => {
+  const [settings, home] = await Promise.all([getSettings(), db.collection('pages').findOne({ key: 'home' })]);
+  home.sections = home.sections.filter((s) => s.live);
+  res.json({ ...settings, share: shareUrl('page', home, settings) });
+});
 
 router.get('/pages', async (req, res) => {
   const pages = await db.collection('pages').find(live, { projection: { key: 1, path: 1, name: 1, updatedAt: 1, seo: 1 } }).toArray();
@@ -29,7 +36,8 @@ router.get('/pages', async (req, res) => {
 router.get('/pages/:key', async (req, res) => {
   const page = await db.collection('pages').findOne({ key: req.params.key, ...live });
   if (!page) throw notFound();
-  res.json({ ...out(page), sections: page.sections.filter((s) => s.live) });
+  const shown = { ...page, sections: page.sections.filter((s) => s.live) };
+  res.json(await withShare('page', shown));
 });
 
 router.get('/products', async (req, res) => {
@@ -55,7 +63,7 @@ router.get('/products', async (req, res) => {
 router.get('/products/:slug', async (req, res) => {
   const p = await db.collection('products').findOne({ slug: req.params.slug, ...live });
   if (!p) throw notFound('Product');
-  res.json(out(p));
+  res.json(await withShare('product', p));
 });
 
 router.get('/collections', async (req, res) => {
@@ -65,7 +73,7 @@ router.get('/collections', async (req, res) => {
 router.get('/collections/:slug', async (req, res) => {
   const c = await db.collection('collections').findOne({ slug: req.params.slug, ...live });
   if (!c) throw notFound('Collection');
-  res.json(out(c));
+  res.json(await withShare('collection', c));
 });
 
 router.get('/posts', async (req, res) => {
@@ -75,7 +83,7 @@ router.get('/posts', async (req, res) => {
 router.get('/posts/:slug', async (req, res) => {
   const p = await db.collection('posts').findOne({ slug: req.params.slug, ...live });
   if (!p) throw notFound('Article');
-  res.json(out(p));
+  res.json(await withShare('post', p));
 });
 router.get('/redirects', async (req, res) => res.json((await db.collection('redirects').find().toArray()).map(out)));
 

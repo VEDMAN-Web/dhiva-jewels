@@ -31,18 +31,22 @@ export async function saveImage(buffer, { name, alt, id }) {
   return { _id: mediaId, alt, name, width, height, bytes, widths: sizes, createdAt: new Date(), updatedAt: new Date() };
 }
 
-export async function serveImage(req, res) {
-  const m = /^([a-z0-9-]+)-(\d+)\.webp$/.exec(req.params.file);
-  if (!m) return res.status(404).end();
-  const [, id, w] = m;
-  let file = fileFor(id, Number(w));
+// The saved photo closest to the wanted width, never smaller when a bigger one exists. Undefined when there is no such photo.
+export async function photoFile(id, w = WIDTHS.at(-1)) {
+  const file = fileFor(id, w);
   try {
     await access(file);
+    return file;
   } catch {
     const sizes = (await readdir(config.mediaDir)).filter((f) => f.startsWith(`${id}-`)).map((f) => /^(.+)-(\d+)\.webp$/.exec(f)).filter((x) => x?.[1] === id).map((x) => Number(x[2])).sort((a, b) => a - b);
-    if (!sizes.length) return res.status(404).end();
-    file = fileFor(id, sizes.find((s) => s >= Number(w)) ?? sizes.at(-1));
+    return sizes.length ? fileFor(id, sizes.find((s) => s >= w) ?? sizes.at(-1)) : undefined;
   }
+}
+
+export async function serveImage(req, res) {
+  const m = /^([a-z0-9-]+)-(\d+)\.webp$/.exec(req.params.file);
+  const file = m && (await photoFile(m[1], Number(m[2])));
+  if (!file) return res.status(404).end();
   res.set('Cache-Control', 'public, max-age=31536000, immutable').set('Cross-Origin-Resource-Policy', 'cross-origin');
   res.type('webp').sendFile(resolve(file));
 }

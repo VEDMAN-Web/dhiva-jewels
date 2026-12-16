@@ -4,7 +4,6 @@ import { PostCards, Sections } from '@/components/sections';
 import { Crumbs, Json } from '@/components/ui';
 import { getPage, getPages, getPosts, getProducts, getSettings, movedOrMissing } from '@/lib/api';
 import { crumbSchema, listSchema, meta } from '@/lib/seo';
-import type { Img } from '@/lib/types';
 
 // Every page made of sections: home, story, help, offer, policies and any page added in admin.
 type Props = { params: Promise<{ path?: string[] }> };
@@ -22,8 +21,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const page = await load(props);
   const settings = await getSettings();
   const first = page.sections[0]?.props ?? {};
-  const image: Img | undefined = first.slides?.[0]?.image ?? page.sections.find((s) => s.props.image)?.props.image;
-  return meta({ path: page.path, title: `${first.title ?? page.name} | ${settings.storeName}`, description: first.text || settings.tagline, image, seo: page.seo, settings });
+  return meta({ path: page.path, title: `${first.title ?? page.name} | ${settings.storeName}`, description: first.text || settings.tagline, share: page.share, seo: page.seo, settings });
 }
 
 export default async function Page(props: Props) {

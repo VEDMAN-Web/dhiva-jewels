@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
+import { plainMeta } from '@/lib/seo';
 import { Band } from '@/components/sections';
 import { Cards, Heading } from '@/components/ui';
 import { getProducts, getSettings } from '@/lib/api';
 import { rupees } from '@/lib/format';
 import BagView from './BagView';
 
-export const metadata: Metadata = { title: 'Your bag | Dhiva', robots: { index: false } };
+export const generateMetadata = async (): Promise<Metadata> => plainMeta('/bag', 'Your Bag', 'The pieces you picked are waiting. Check your bag and place your order.', await getSettings());
 export const dynamic = 'force-dynamic';
 
 export default async function Bag() {

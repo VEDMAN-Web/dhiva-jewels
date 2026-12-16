@@ -183,3 +183,16 @@ test('the owner link sets a password once', async () => {
   assert.equal((await call('POST', '/admin/login', { email: 'boss@example.com', password: 'a-brand-new-one' }, null)).status, 200);
   assert.ok(!JSON.stringify((await call('GET', '/admin/admins')).body).includes('invite'));
 });
+
+test('link preview cards follow the product', async () => {
+  const before = (await call('GET', '/products/coin-layers')).body.share;
+  const card = await call('GET', before);
+  assert.equal(card.status, 200);
+  assert.match(card.headers.get('cache-control'), /immutable/);
+  await database.db.collection('products').updateOne({ slug: 'coin-layers' }, { $set: { price: 501 } });
+  const after = (await call('GET', '/products/coin-layers')).body.share;
+  assert.notEqual(after, before, 'a new price gets a new address');
+  assert.equal((await call('GET', before)).status, 200, 'an old address still shows a picture');
+  assert.equal((await call('GET', '/media/share/product-nope-0123456789.jpg')).status, 404);
+  assert.equal((await call('GET', '/media/share/..%2f..%2fetc%2fpasswd')).status, 404);
+});

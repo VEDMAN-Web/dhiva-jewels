@@ -19,7 +19,7 @@ async function load({ params }: Props) {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { p, c } = await load(props);
-  return meta({ path: `/product/${p.slug}`, ...autoProductMeta(p, c), image: p.images[0], seo: p.seo, settings: await getSettings() });
+  return meta({ path: `/product/${p.slug}`, ...autoProductMeta(p, c), share: p.share, seo: p.seo, settings: await getSettings() });
 }
 
 export default async function ProductPage(props: Props) {

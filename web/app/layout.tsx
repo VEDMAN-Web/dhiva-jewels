@@ -12,7 +12,7 @@ import { siteUrl, storeSchema } from '@/lib/seo';
 const serif = localFont({ src: '../styles/fonts/cormorant.woff2', weight: '600 700', variable: '--font-serif', display: 'swap', fallback: ['Georgia', 'serif'], adjustFontFallback: 'Times New Roman' });
 const sans = localFont({ src: '../styles/fonts/montserrat.woff2', weight: '400 600', variable: '--font-sans', display: 'swap', fallback: ['Arial', 'sans-serif'] });
 
-export const metadata: Metadata = { metadataBase: new URL(siteUrl) };
+export const metadata: Metadata = { metadataBase: new URL(siteUrl), applicationName: 'Dhiva', appleWebApp: { title: 'Dhiva' } };
 export const viewport: Viewport = { themeColor: '#2C040D', width: 'device-width', initialScale: 1 };
 
 export default async function Layout({ children }: { children: ReactNode }) {

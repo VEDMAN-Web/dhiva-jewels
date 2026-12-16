@@ -15,7 +15,7 @@ const load = async ({ params }: Props) => { const { slug } = await params; retur
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const b = await load(props);
   const settings = await getSettings();
-  return meta({ path: `/blog/${b.slug}`, title: `${b.title} | ${settings.storeName}`, description: b.blocks[0]?.text ?? b.hook, image: b.image, seo: b.seo, settings, type: 'article' });
+  return meta({ path: `/blog/${b.slug}`, title: `${b.title} | ${settings.storeName}`, description: b.blocks[0]?.text ?? b.hook, share: b.share, seo: b.seo, settings, type: 'article' });
 }
 
 export default async function Article(props: Props) {
