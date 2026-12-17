@@ -10,13 +10,14 @@ export default function Smooth() {
     const parts = [...document.querySelectorAll('.hd, main > *, .ft')];
     const shown = new Set<Element>();
     let moving = false;
+    const phone = matchMedia('(max-width: 820px)').matches;
     let idle: ReturnType<typeof setTimeout>;
     const apply = () => {
       for (const a of document.getAnimations()) {
         const target = (a.effect as KeyframeEffect | null)?.target;
         if (!target || a.timeline !== document.timeline || a.effect!.getTiming().iterations !== Infinity) continue;
         const part = target.closest('.hd, main > *, .ft');
-        const run = !part || (shown.has(part) && (!moving || part.classList.contains('mq')));
+        const run = !part || (shown.has(part) && (!moving || (!phone && part.classList.contains('mq'))));
         if (run ? a.playState === 'paused' : a.playState === 'running') a[run ? 'play' : 'pause']();
       }
     };
@@ -27,7 +28,7 @@ export default function Smooth() {
       bar.classList.toggle('past', scrollY > 260);
       if (!moving) { moving = true; apply(); }
       clearTimeout(idle);
-      idle = setTimeout(() => { moving = false; apply(); }, 180);
+      idle = setTimeout(() => { moving = false; apply(); }, phone ? 700 : 180); // on phones one swipe follows another, so wait a little longer
     };
     addEventListener('scroll', onScroll, { passive: true });
 
