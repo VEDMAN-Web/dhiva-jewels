@@ -99,3 +99,4 @@ html { background: var(--iv, #FFF8EA); }
 @media (prefers-reduced-motion: reduce) { .k *, .k *::before, .k *::after { animation: none !important; transition: none !important; } .k details::details-content { transition: none; } }
 /* On phones the words sit over the photo: taps beside the button go through to the photo. */
 @media (max-width: 820px) { .k .hv .hx { pointer-events: none; } .k .hv .hx a { pointer-events: auto; } }
+.k .hv::after { pointer-events: none; }
