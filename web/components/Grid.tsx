@@ -13,7 +13,7 @@ export default function Grid({ cards, prices, step = 20 }: { cards: ReactNode[];
         <p style={{ fontSize: 15, color: 'var(--soft)' }}>{cards.length} pieces</p>
         <select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value)}><option value="new">New first</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select>
       </div>
-      <div className="g5 sg2 gr">{order.map((i, at) => <div key={i} className={at >= show ? 'more-hidden' : 'cell'}>{cards[i]}</div>)}</div>
+      <div className="g5 sg2 gr">{order.map((i, at) => <div key={i} style={at >= step ? { animationDelay: `${(at - step) * 60}ms` } : undefined} className={at >= show ? 'more-hidden' : at >= step ? 'cell late' : 'cell'}>{cards[i]}</div>)}</div>
       {cards.length > show && <div style={{ textAlign: 'center', paddingTop: 34 }}><button className="ob" onClick={() => setShow(1e6)}>Show {cards.length - show} more</button></div>}
     </>
   );

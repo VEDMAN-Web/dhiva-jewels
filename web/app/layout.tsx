@@ -1,3 +1,4 @@
+import Motion from '@/components/Motion';
 import Smooth from '@/components/Smooth';
 import Visit from '@/components/Visit';
 import type { Metadata, Viewport } from 'next';
@@ -6,6 +7,7 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import '../styles/design.css';
 import '../styles/light.css';
+import '../styles/motion.css';
 import { BagLink, BagMessage, Menu, Nav, TabBar } from '@/components/Shell';
 import { Icon, Json } from '@/components/ui';
 import { getCollections, getSettings } from '@/lib/api';
@@ -40,6 +42,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
           </div></header>
           <main id="main">{children}</main>
           <Smooth />
+          <Motion />
           <Visit />
           <footer className="ft"><div className="w fg">
             <div><Link className="lo foil" href="/" style={{ display: 'inline-block' }}>dhiva</Link><p className="j" lang="en-GB" style={{ marginTop: 8, maxWidth: 340 }}>{s.footerText}</p></div>

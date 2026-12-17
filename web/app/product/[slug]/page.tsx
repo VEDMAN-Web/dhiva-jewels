@@ -41,13 +41,13 @@ export default async function ProductPage(props: Props) {
     <>
       <Crumbs trail={trail} />
       <section className="w pd">
-        <Gallery images={p.images}>{offer.on && <div className="mg"><span>{offer.count} for</span><b>{rupees(offer.price)}</b></div>}</Gallery>
+        <Gallery images={p.images}>{offer.on && <Link className="mg" href="/offers/3-for-999"><span>{offer.count} for</span><b>{rupees(offer.price)}</b></Link>}</Gallery>
         <div className="pi">
           {p.hook && <p className="hq">{p.hook}</p>}
           <h1>{p.name}</h1>
           <p className="pr"><Price p={p} /></p>
           <Paragraphs text={p.description} />
-          {offer.on && <div className="off"><Icon name="box" /><span className="j" lang="en-GB">Add any {offer.count - 1} more pieces and pay {rupees(offer.price)} for all {offer.count}. The offer applies by itself in your bag.</span></div>}
+          {offer.on && <Link className="off" href="/offers/3-for-999"><Icon name="box" /><span className="j" lang="en-GB">Add any {offer.count - 1} more pieces and pay {rupees(offer.price)} for all {offer.count}. The offer applies by itself in your bag.</span></Link>}
           {p.stock > 0 ? <div className="ac"><BigAdd item={item} /><BuyNow item={item} /></div> : <p className="note">This piece is sold out right now. <Link href={`/jewellery/${p.category}`} style={{ textDecoration: 'underline' }}>See similar pieces</Link></p>}
           <div style={{ marginTop: 26 }}>
             <details open><summary><h2 style={{ font: 'inherit', margin: 0 }}>Details</h2><Icon name="down" /></summary><table className="spec"><tbody>{facts.map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table></details>

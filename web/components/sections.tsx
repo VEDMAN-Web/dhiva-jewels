@@ -18,16 +18,16 @@ async function HeroSection({ p }: { p: P }) {
   return (
     <Hero slides={p.slides} heading={p.heading} seconds={Math.max(3, p.seconds || 5)} tiles={tiles.length > 0 && <div className="dk">{tiles.map((t) => <Link key={t.slug} className="glass" href={`/product/${t.slug}`} prefetch={false}><span><Photo img={t.images[0]} alt="" sizes="112px" max={320} /></span>{t.name}<br /><Price p={t} /></Link>)}</div>}>
       <Star className="sp" size={22} style={{ left: '47%', top: '12%' }} /><Star className="sp" size={14} style={{ left: '52%', top: '62%', animationDelay: '1.1s' }} /><Star className="sp" size={18} style={{ left: '93%', top: '20%', animationDelay: '.6s' }} />
-      {p.badge && <div className="mg"><span>{p.badgeTop}</span><b>{p.badge}</b><span>{p.badgeBottom}</span></div>}
+      {p.badge && <Link className="mg" href="/jewellery"><span>{p.badgeTop}</span><b>{p.badge}</b><span>{p.badgeBottom}</span></Link>}
     </Hero>
   );
 }
 
 async function Ribbon() {
-  const { ribbon } = await getSettings();
+  const { ribbon, offer } = await getSettings();
   if (!ribbon.length) return null;
   const half = Array.from({ length: Math.max(2, Math.ceil(12 / ribbon.length)) }, () => ribbon).flat();
-  return <div className="mq" role="note" aria-label={`${ribbon.join('. ')}.`}><div aria-hidden="true">{[...half, ...half].map((t, i) => <span key={i}>{t}<Star size={15} /></span>)}</div></div>;
+  return <Link className="mq" href={offer.on ? '/offers/3-for-999' : '/jewellery'} style={{ display: 'block' }} aria-label={`${ribbon.join('. ')}.`}><div aria-hidden="true">{[...half, ...half].map((t, i) => <span key={i}>{t}<Star size={15} /></span>)}</div></Link>;
 }
 
 const Arches = ({ p }: { p: P }) => (
@@ -55,7 +55,7 @@ async function Spotlight({ p }: { p: P }) {
   const items = await pick(p.products);
   return (
     <section className="w cv" style={{ paddingTop: 96 }}><div className="sv rv">
-      <Arch className="pz"><Photo img={p.image} sizes="(max-width:820px) 120px, 270px" max={640} /></Arch>
+      <Arch className="pz"><Link className="fill" href={p.button?.href || '/jewellery'} tabIndex={-1}><Photo img={p.image} sizes="(max-width:820px) 120px, 270px" max={640} /></Link></Arch>
       <div><h2 style={{ fontSize: 44 }}>{p.title}</h2><p className="j" lang="en-GB" style={{ margin: '10px 0 18px' }}>{p.text}</p><Go to={p.button} className="bk" /></div>
       <div className="x">{items.map((t) => <Link key={t.slug} href={`/product/${t.slug}`} prefetch={false}><span><Photo img={t.images[0]} alt="" sizes="(max-width:820px) 22vw, 130px" max={320} /></span>{t.name}<br /><Price p={t} /></Link>)}</div>
     </div></section>
@@ -78,7 +78,7 @@ async function BlogRow({ p }: { p: P }) {
   return <section className="w sec cv"><Heading title={p.title} text={p.text} /><PostCards posts={posts} />{p.button?.href && <div style={{ textAlign: 'center', paddingTop: 30 }}><Go to={p.button} className="ob" /></div>}</section>;
 }
 
-const TrustBar = ({ p }: { p: P }) => <section className="w cv" style={{ paddingBottom: 56 }}><div className="fx sg2">{p.items.map((x: P, i: number) => <span key={i}><Icon name={x.icon} />{x.text}</span>)}</div></section>;
+const TrustBar = ({ p }: { p: P }) => <section className="w cv" style={{ paddingBottom: 56 }}><div className="fx sg2">{p.items.map((x: P, i: number) => <span key={i}><Link href={x.icon === 'chat' ? '/help' : '/shipping-and-returns'}><Icon name={x.icon} />{x.text}</Link></span>)}</div></section>;
 const Signup = ({ p }: { p: P }) => <section className="sg cv"><div className="w"><div className="rv"><h2 className="foil">{p.title}</h2>{p.text && <p className="j" lang="en-GB">{p.text}</p>}</div><SignupForm button={p.buttonText || 'Tell me first'} /></div></section>;
 
 export const Band = ({ title, hook, text, mood = 'wine', children }: { title: string; hook?: string; text?: string; mood?: string; children?: ReactNode }) => (

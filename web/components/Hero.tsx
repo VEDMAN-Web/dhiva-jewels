@@ -51,6 +51,7 @@ export default function Hero({ slides, heading, seconds, tiles, children }: { sl
             {(i === 0 || rest) && <img src={media(x.image.id, 640)} srcSet={srcSet(x.image.id)} sizes={photoSizes} alt={x.image.alt} width={482} height={678} fetchPriority={i === 0 ? 'high' : 'low'} decoding={i === 0 ? 'sync' : 'async'} style={{ objectPosition: x.image.pos }} />}
           </div>
         ))}
+        {s.button?.href && <Link className="hl" href={s.button.href} tabIndex={-1} aria-hidden="true" />}
       </div>
       {children}
       <div className={`hx ${first ? 'first' : ''}`}>

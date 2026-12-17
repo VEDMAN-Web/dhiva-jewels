@@ -1,0 +1,99 @@
+/* Movement. Only position, size, turn and see-through change, because the graphics chip does those alone, without redrawing the page. */
+html { background: var(--iv, #FFF8EA); }
+
+/* Parts that enter when you scroll to them. components/Motion.tsx marks them. */
+.k [data-in] { opacity: 0; }
+.k [data-in]:focus-within { opacity: 1; }
+.k [data-in][data-on] { opacity: 1; animation: in-rise .85s calc(var(--n, 0) * 75ms) cubic-bezier(.16, .84, .3, 1) backwards; }
+.k [data-in='head'][data-on] { animation-name: in-head; animation-duration: .9s; animation-delay: calc(var(--n, 0) * 110ms); }
+.k [data-in='pop'][data-on] { animation-name: in-pop; animation-duration: .7s; animation-timing-function: cubic-bezier(.34, 1.5, .64, 1); }
+.k [data-in='card'][data-on] { animation-name: in-card; }
+.k [data-in='left'][data-on] { animation-name: in-left; animation-duration: 1s; }
+.k [data-in='right'][data-on] { animation-name: in-right; animation-duration: 1s; }
+.k [data-in='drop'][data-on] { animation-name: in-drop; animation-duration: .95s; animation-delay: calc(var(--n, 0) * 130ms); animation-timing-function: linear; }
+.k [data-in='swing'][data-on] { animation-name: in-swing; animation-duration: .95s; animation-delay: calc(var(--n, 0) * 110ms); }
+.k [data-in='flip'][data-on] { animation-name: in-flip; animation-duration: .8s; animation-delay: calc(var(--n, 0) * 110ms); }
+.k [data-in='slide'][data-on] { animation-name: in-slide; animation-duration: .6s; }
+.k [data-in='soft'][data-on] { animation-name: in-soft; animation-duration: .7s; }
+@keyframes in-rise { from { opacity: 0; translate: 0 64px; scale: .97; } }
+@keyframes in-head { from { opacity: 0; translate: 0 44px; scale: .92; } }
+@keyframes in-pop { from { opacity: 0; translate: 0 46px; scale: .6; rotate: -7deg; } }
+@keyframes in-card { from { opacity: 0; translate: 0 84px; scale: .9; rotate: 2.5deg; } }
+@keyframes in-left { from { opacity: 0; translate: -90px 0; rotate: -5deg; } }
+@keyframes in-right { from { opacity: 0; translate: 80px 0; } }
+@keyframes in-drop { from { opacity: 0; translate: 0 -120px; rotate: -70deg; } 45% { opacity: 1; translate: 0; rotate: 8deg; } 62% { translate: 0 -22px; rotate: -4deg; } 80% { translate: 0; rotate: 0deg; } 90% { translate: 0 -6px; } to { translate: 0; } }
+@keyframes in-swing { from { opacity: 0; translate: 70px 40px; rotate: 4deg; } }
+@keyframes in-flip { from { opacity: 0; translate: 0 34px; rotate: y 85deg; } }
+@keyframes in-slide { from { opacity: 0; translate: -46px 0; } }
+@keyframes in-soft { from { opacity: 0; translate: 0 26px; } }
+/* Photos inside the cards settle from a closer view. */
+.k [data-on] .q img, .k [data-on] .ar img { animation: settle 1.3s calc(var(--n, 0) * 75ms) cubic-bezier(.16, .84, .3, 1) backwards; }
+@keyframes settle { from { scale: 1.35; } }
+
+/* These replace the older scroll effects, which needed a redraw on every frame. */
+.k .rv, .k .sg2 > *, .k .tt i { animation: none; }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .k .pz img { scale: 1.2; animation: float linear both; animation-timeline: view(); }
+    @media (min-width: 821px) {
+      .k .hv .hi, .k .hv .af { animation: sink linear both; animation-timeline: scroll(); animation-range: 0 620px; }
+      .k .hv .hx { animation: lift linear both; animation-timeline: scroll(); animation-range: 0 620px; }
+    }
+  }
+}
+@keyframes float { from { translate: 0 -8%; } to { translate: 0 8%; } }
+@keyframes sink { to { translate: 0 90px; } }
+@keyframes lift { 35% { opacity: 1; } to { translate: 0 -46px; opacity: .15; } }
+
+/* The product page builds itself when it opens. */
+.k .pi > * { animation: in-soft .7s cubic-bezier(.16, .84, .3, 1) backwards; }
+.k .pi > :nth-child(2) { animation-delay: .07s; }
+.k .pi > :nth-child(3) { animation-delay: .14s; }
+.k .pi > :nth-child(4) { animation-delay: .21s; }
+.k .pi > :nth-child(5) { animation-delay: .28s; }
+.k .pi > :nth-child(n + 6) { animation-delay: .35s; }
+.k .tn button { animation: in-slide .6s .2s backwards; }
+.k .tn button + button { animation-delay: .3s; }
+.k .fr img.next { animation: turn .55s cubic-bezier(.16, .84, .3, 1); }
+@keyframes turn { from { opacity: .2; scale: 1.14; } }
+.k .cell.late { animation: in-card .8s cubic-bezier(.16, .84, .3, 1) backwards; }
+
+/* Answers to a tap or the mouse */
+.k :is(.bt, .ob, .bk, .ib, .ch a, .pk button, .bigpk button, .tn button, .dk a, .fx a, .ca a, .vb a, .bc1, .th button, .mg):active { scale: .94; }
+.k :is(.ob, .bk) { transition: background .25s, color .25s, translate .25s; }
+@media (hover: hover) {
+  .k :is(.bt, .ob, .bk):hover { translate: 0 -3px; }
+  .k .ch a, .k .fx a, .k .fb a, .k .pk button { transition: translate .25s, background .25s, color .25s; }
+  .k .ch a:hover, .k .fx a:hover, .k .pk button:hover { translate: 0 -4px; }
+  .k .hd .ib .ic { transition: scale .25s, rotate .25s; }
+  .k .hd .ib:hover .ic { scale: 1.18; rotate: -8deg; }
+  .k .ca a .ar, .k .bc1 .q img { transition: scale .5s cubic-bezier(.2, .8, .2, 1); }
+  .k .ca a:hover .ar { scale: 1.06; }
+  .k .bc1:hover .q img { scale: 1.1; }
+}
+.k .ht.on::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid #A3173A; animation: ring .6s ease-out both; pointer-events: none; }
+@keyframes ring { from { scale: .5; opacity: 1; } to { scale: 1.7; opacity: 0; } }
+:root { interpolate-size: allow-keywords; }
+.k details::details-content { height: 0; overflow: clip; transition: height .4s cubic-bezier(.2, .8, .2, 1), content-visibility .4s allow-discrete; }
+.k details[open]::details-content { height: auto; }
+.fly { position: fixed; left: 0; top: 0; z-index: 90; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid #E9C673; box-shadow: 0 10px 24px -8px rgba(44, 4, 13, .6); pointer-events: none; }
+.k .go1 { position: fixed; z-index: 95; left: 0; top: 0; width: 100%; height: 4px; background: linear-gradient(90deg, #B9812B, #FFE9B0, #D9A441); transform-origin: 0 50%; animation: load 6s cubic-bezier(.1, .7, .2, 1) both; pointer-events: none; }
+.k .go1[hidden] { display: none; }
+@keyframes load { from { scale: 0 1; } to { scale: .94 1; } }
+
+/* Things that look like something to tap now are: hero photo, round badges, promises, product photo. */
+.k .fill { display: block; width: 100%; height: 100%; }
+.k .hl { position: absolute; inset: 0; z-index: 5; }
+.k .fx a { display: block; background: none; padding: 0; border: 0; color: inherit; }
+.k .sl > * { cursor: pointer; }
+.k .zo { position: absolute; inset: 3px; z-index: 2; cursor: zoom-in; border-radius: 15px; }
+.k dialog.zoom { border: 0; padding: 0; margin: auto; width: 100%; max-width: none; height: 100%; max-height: none; background: none; overflow: hidden; }
+.k dialog.zoom::backdrop { background: rgba(44, 4, 13, .88); }
+.k .zoom img { position: absolute; inset: 0; margin: auto; width: min(94%, calc(90 * var(--vh))); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 18px; animation: turn .45s cubic-bezier(.16, .84, .3, 1); }
+.k .zoom button { position: absolute; z-index: 2; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #FFE9B0; background: rgba(75, 10, 24, .9); border: 1px solid rgba(255, 233, 176, .5); }
+.k .zoom .x1 { right: 18px; top: 18px; }
+.k .zoom .x2 { left: 18px; top: calc(50% - 26px); rotate: 90deg; }
+.k .zoom .x3 { right: 18px; top: calc(50% - 26px); rotate: -90deg; }
+
+@media (prefers-reduced-motion: reduce) { .k *, .k *::before, .k *::after { animation: none !important; transition: none !important; } .k details::details-content { transition: none; } }
