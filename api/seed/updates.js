@@ -133,6 +133,14 @@ const updates = {
     slides.unshift(...slides.splice(at, 1));
     await db.collection('pages').updateOne({ _id: home._id }, { $set: { sections: home.sections, updatedAt: new Date() } });
   },
+  '2026-12-18-thoda-gold-slide-last': async () => {
+    const home = await db.collection('pages').findOne({ path: '/' });
+    const slides = home?.sections.find((x) => x.type === 'hero')?.props.slides ?? [];
+    const at = slides.findIndex((x) => x.title === 'Thoda gold. Har roz.');
+    if (at < 0 || at === slides.length - 1) return;
+    slides.push(...slides.splice(at, 1));
+    await db.collection('pages').updateOne({ _id: home._id }, { $set: { sections: home.sections, updatedAt: new Date() } });
+  },
 };
 
 export async function update() {
